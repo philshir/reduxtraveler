@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="gs-a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c99a1c"/><stop offset="1" stop-color="#e6c225"/></linearGradient>
+    <linearGradient id="gs-b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7e52a"/><stop offset="1" stop-color="#fbee4a"/></linearGradient>
+    <linearGradient id="gs-c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbf3a0"/><stop offset="1" stop-color="#f5e553"/></linearGradient>
+    <linearGradient id="gs-d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2dc2c"/><stop offset="1" stop-color="#bf9718"/></linearGradient>
+    <linearGradient id="gs-e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf099"/><stop offset="1" stop-color="#d9b425"/></linearGradient>
+    <linearGradient id="gs-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c08a1a"/><stop offset="1" stop-color="#8a5a0e"/></linearGradient>
+    <linearGradient id="gs-g" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b21f"/><stop offset="1" stop-color="#b38a14"/></linearGradient>
+    <linearGradient id="gs-h" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e02c"/><stop offset="1" stop-color="#e2c21f"/></linearGradient>
+    <linearGradient id="gs-i" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#f8ec8a"/><stop offset="1" stop-color="#e8d040"/></linearGradient>
+    <linearGradient id="gs-j" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#b3800f"/><stop offset="1" stop-color="#9a6a10"/></linearGradient>
+  </defs>
+  <!-- top arm -->
+  <polygon points="49.9,6 38.4,37.4 49.9,54.1" fill="url(#gs-a)"/>
+  <polygon points="49.9,6 62.2,37.4 49.9,54.1" fill="url(#gs-b)"/>
+  <!-- right arm -->
+  <polygon points="98.4,38.5 62.2,37.4 49.9,54.1" fill="url(#gs-c)"/>
+  <polygon points="98.4,38.5 69.8,59.8 49.9,54.1" fill="url(#gs-d)"/>
+  <!-- bottom-right arm -->
+  <polygon points="79.2,95.3 69.8,59.8 49.9,54.1" fill="url(#gs-e)"/>
+  <polygon points="79.2,95.3 49.9,77 49.9,54.1" fill="url(#gs-f)"/>
+  <!-- bottom-left arm -->
+  <polygon points="21.1,95.3 49.9,77 49.9,54.1" fill="url(#gs-g)"/>
+  <polygon points="21.1,95.3 29.7,59.8 49.9,54.1" fill="url(#gs-h)"/>
+  <!-- left arm -->
+  <polygon points="1.8,38.5 38.4,37.4 49.9,54.1" fill="url(#gs-i)"/>
+  <polygon points="1.8,38.5 29.7,59.8 49.9,54.1" fill="url(#gs-j)"/>
+</svg>

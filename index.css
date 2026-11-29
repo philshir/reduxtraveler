@@ -1359,7 +1359,7 @@ figure.hero {
 }
 
 .cali-travel-guide-highlight {
-  margin: 5px 0 0 0;
+  margin: 0;
   font-size: 14px;
 }
 
@@ -1547,6 +1547,19 @@ font-size: 16px;
 }
 .nyc-regions-margin {
  margin: 6px 0;
+}
+.award {
+  position: absolute;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 2px;
+  top: 10px;
+  left: 10px;
+  font-size: 14px;
+}
+.award img {
+  width: 20px;
+  height: 20px;
 }
 
 /* 1. Hide the link off-screen by default */
@@ -3565,6 +3578,7 @@ display: flex;
   }
   
   .cali-travel-guide-highlight {
+    margin: 5px 0 0 0;
     font-size: 18px;
   }
 
@@ -4728,4 +4742,17 @@ section h2 {
 /* Top Locations title as a heading: keep the former div spacing */
 h2.best-location-card-title {
   margin: 0;
+}
+
+/* State title + mini state map (region pages) */
+.state-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.state-title-map {
+  height: 75px;
+  width: auto;
+  flex-shrink: 0;
 }
