@@ -2847,7 +2847,14 @@ h2.overview-heading .overview-chevron {
 }
 
 .overview-chevron {
+  display: inline-flex;
   transition: transform 0.3s ease;
+}
+
+.overview-chevron .caret-svg {
+  width: 0.625em;
+  height: 1em;
+  display: block;
 }
 
 .overview-item.active .overview-chevron {
