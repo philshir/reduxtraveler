@@ -2160,6 +2160,9 @@ star-title
   font-family: Arial, sans-serif;
   font-size: 15px;
 }
+.itinerary-link {
+  text-align: center;
+}
 .main-article h3 {
   font-size: 22px;
 }
