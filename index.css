@@ -2596,6 +2596,10 @@ text-align: center;
 margin: 3px 0;
 font-weight: 600;
 }
+/* Keep itinerary card titles at card size when placed inside .main-article (overrides .main-article h3) */
+.main-article .state-card-title {
+font-size: 15px;
+}
 .rating-state {
   color: black;
   font-size: 14px;
