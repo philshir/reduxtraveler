@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/seattle/seattle.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
     <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,14 +139,30 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/washington/Seattle_4-hero-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/washington/Seattle_4-hero-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/washington/Seattle_4-hero-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/seattle-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/seattle-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/seattle-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/seattle-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/seattle-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/seattle-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/seattle-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/seattle-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/seattle-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/seattle-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/seattle-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/seattle-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/seattle-hero-1600.jpg 1600w"
+                alt="Seattle skyline and the Space Needle with Mount Rainier behind" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
-            <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:GoldenGateBridge_BakerBeach_MC.jpg">Christian Mehlführer, User:Chmehl</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons</p>
+            <p class="caption"><span class="caption-title">Seattle skyline from Queen Anne Hill</span></p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_4.jpg">Daniel Schwen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
           </div>
       </div>
         </header>
@@ -147,7 +180,7 @@
              <div class="best-location-card-flex-itinerary-links">
         <div class='best-location-card-state-loc-itinerary'>
                           <a href="../../../../itineraries/northwest-itineraries/seattle-3-day-itinerary.html">
-              <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/washington/Seattle_4-hero-400.jpg" alt="Seattle skyline" width="400" height="300" >
+              <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/seattle-hero-400.jpg" alt="Seattle skyline" width="400" height="300" loading="lazy" decoding="async">
             </a>
            <div class="best-location-card-state-info">
               <a href="../../../../itineraries/northwest-itineraries/seattle-3-day-itinerary.html">
@@ -159,7 +192,7 @@
 
         <div class='best-location-card-state-loc-itinerary'>
                           <a href="./seattle-attractions-table.html">
-              <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/washington/Seattle_4-hero-400.jpg" alt="Seattle skyline" width="400" height="300" >
+              <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/seattle-hero-400.jpg" alt="Seattle skyline" width="400" height="300" loading="lazy" decoding="async">
             </a>
            <div class="best-location-card-state-info">
               <a href="./seattle-attractions-table.html">
@@ -175,7 +208,7 @@
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./space-needle.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/space-needle/Space_Needle_seen_from_Wenatchee_Ferry_on_Puget_Sound-thumbnail-400.jpg" alt="Space Needle" width="400" height="300" ></a>
+          <a href="./space-needle.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/space-needle-hero-400.jpg" alt="Space Needle" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./space-needle.html">
             <p class="state-card-title">Space Needle</p>
@@ -185,7 +218,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./pike-place-market.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/pike-place-market/pike-place-thumbnail-400.jpg" alt="Pike Place Market" width="400" height="300" ></a>
+          <a href="./pike-place-market.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/pike-place-market-hero-400.jpg" alt="Pike Place Market" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./pike-place-market.html">
             <p class="state-card-title">Pike Place Market</p>
@@ -195,7 +228,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./chihuly-garden.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/chihuly-garden/Chihuly_Garden_and_Glass_Seattle_Washington17-thumbnail.400.jpg" alt="Chihuly Garden and Glass" width="400" height="300" ></a>
+          <a href="./chihuly-garden.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/chihuly-garden-hero-400.jpg" alt="Chihuly Garden and Glass" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./chihuly-garden.html">
             <p class="state-card-title">Chihuly Garden and Glass</p>
@@ -205,7 +238,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./museum-of-pop-culture.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/museum-of-pop-culture/museum-of-pop-culture-hero-400.jpg" alt="Museum of Pop Culture" width="400" height="300" ></a>
+          <a href="./museum-of-pop-culture.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/EMPPano11-400.jpg" alt="Museum of Pop Culture" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./museum-of-pop-culture.html">
             <p class="state-card-title">Museum of Pop Culture</p>
@@ -215,7 +248,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./kerry-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/kerry-park/kerry-park-hero-400.jpg" alt="Kerry Park" width="400" height="300" ></a>
+          <a href="./kerry-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Kerry_Park_%26_Seattle_skyline_01-400.jpg" alt="Kerry Park" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./kerry-park.html">
             <p class="state-card-title">Kerry Park</p>
@@ -225,7 +258,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./gas-works-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/gas-works-park/gas-works-park-hero-400.jpg" alt="Gas Works Park" width="400" height="300" ></a>
+          <a href="./gas-works-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Seattle_from_Gas_Works_Park2013-400.jpg" alt="Gas Works Park" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./gas-works-park.html">
             <p class="state-card-title">Gas Works Park</p>
@@ -235,7 +268,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./seattle-great-wheel.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/seattle-great-wheel/seattle-great-wheel-hero-400.jpg" alt="Seattle Great Wheel" width="400" height="300" ></a>
+          <a href="./seattle-great-wheel.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/seattle-great-wheel-hero-400.jpg" alt="Seattle Great Wheel" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./seattle-great-wheel.html">
             <p class="state-card-title">Seattle Great Wheel</p>
@@ -245,7 +278,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./discovery-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/washington/seattle/discovery-park/discovery-park-hero-400.jpg" alt="Discovery Park" width="400" height="300" ></a>
+          <a href="./discovery-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Seattle_-_Discovery_Park_08-400.jpg" alt="Discovery Park" width="400" height="300" loading="lazy" decoding="async"></a>
           <div class="best-location-card-state-info">
             <a href="./discovery-park.html">
             <p class="state-card-title">Discovery Park</p>
@@ -269,10 +302,10 @@
               <a href="./alki-beach.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/2008-05-25_Alki_Beach_(Seattle)_IMG_0466-400.jpg" alt="Sandy shoreline of Alki Beach in West Seattle" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:2008-05-25_Alki_Beach_(Seattle)_IMG_0466.jpg">Steven Pavlov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./alki-beach.html">Alki Beach</a></h2>
@@ -290,11 +323,10 @@
               <a href="./burke-museum-of-natural-history-and-culture.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="Burke Museum of Natural History and Culture" width="400" height="300"
+                src="https://images.reduxtraveler.com/Burke_Museum_of_Natural_History_and_Culture_in_Seattle,_Washington-400.jpg" alt="Exterior of the Burke Museum of Natural History and Culture" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption">
-        <a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Burke_Museum_of_Natural_History_and_Culture_in_Seattle,_Washington.jpg">Richard N Horne</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./burke-museum-of-natural-history-and-culture.html">Burke Museum of Natural History and Culture</a></h2>
@@ -312,10 +344,10 @@
               <a href="./amazon-spheres.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/amazon-spheres-hero-400.jpg" alt="Glass domes of the Amazon Spheres in downtown Seattle" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./amazon-spheres.html">The Spheres (Amazon Spheres)</a></h2>
@@ -335,10 +367,10 @@
               <a href="./ballard-locks.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Ballard_Locks-400.jpg" alt="Aerial view of the Ballard Locks" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Ballard_Locks.jpg">Seachaz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./ballard-locks.html">Ballard Locks</a></h2>
@@ -356,10 +388,10 @@
               <a href="./chihuly-garden.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/chihuly-garden/Chihuly_Garden_and_Glass_Seattle_Washington17-thumbnail.400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/chihuly-garden-hero-400.jpg" alt="Red and yellow glass flowers in the Chihuly Glasshouse with the Space Needle above" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Chihuly_Garden_and_Glass_Seattle_Washington17.jpg" target="_blank" rel="noopener">Burley Packwood</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Chihuly_Garden_and_Glass_Seattle_Washington17.jpg">Burley Packwood</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./chihuly-garden.html">Chihuly Garden and Glass</a></h2>
@@ -376,10 +408,10 @@
               <a href="./discovery-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seattle_-_Discovery_Park_08-400.jpg" alt="South beach of Discovery Park looking southeast from West Point" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_-_Discovery_Park_08.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./discovery-park.html">Discovery Park</a></h2>
@@ -398,10 +430,10 @@
               <a href="./fremont-troll.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Fremont_troll-400.jpg" alt="The Fremont Troll sculpture under the Aurora Bridge" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Fremont_troll.jpg">Sambusak74</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./fremont-troll.html">Fremont Troll</a></h2>
@@ -419,10 +451,10 @@
               <a href="./gas-works-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seattle_from_Gas_Works_Park2013-400.jpg" alt="Seattle skyline at sunset across Lake Union from Gas Works Park" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_from_Gas_Works_Park2013.jpg">WikiPedant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./gas-works-park.html">Gas Works Park</a></h2>
@@ -440,10 +472,10 @@
                 <a href="./gum-wall.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/gum-wall/Gum_wall,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_19-21_HDR-thumbnail-400.jpg" alt="getty-museum" width="400" height="300"
+                src="https://images.reduxtraveler.com/gum-wall-hero-400.jpg" alt="Gum-covered walls of Post Alley under Pike Place Market" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Gum_wall,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_19-21_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Gum_wall,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_19-21_HDR.jpg">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
                 <h2 class="navy"><a href="./gum-wall.html">Gum Wall</a></h2>
@@ -462,10 +494,10 @@
               <a href="./international-fountain.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/International_Fountain_with_Space_Needle-400.jpg" alt="International Fountain with the Space Needle behind it" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:International_Fountain_with_Space_Needle.jpg">DimiTalen</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./international-fountain.html">International Fountain</a></h2>
@@ -483,10 +515,10 @@
               <a href="./kerry-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kerry_Park_%26_Seattle_skyline_01-400.jpg" alt="Kerry Park with the downtown Seattle skyline behind it" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kerry_Park_%26_Seattle_skyline_01.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./kerry-park.html">Kerry Park</a></h2>
@@ -504,10 +536,10 @@
               <a href="./klondike-gold-rush-national-historical-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Klondike_Gold_Rush_Museum_and_Visitor_Center_(472dcf7a-2857-40f9-bd80-063ecdc82d49)-400.jpg" alt="Klondike Gold Rush Museum and Visitor Center in a brick building in Pioneer Square" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Klondike_Gold_Rush_Museum_and_Visitor_Center_(472dcf7a-2857-40f9-bd80-063ecdc82d49).JPG">NPS Photo</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./klondike-gold-rush-national-historical-park.html">Klondike Gold Rush National Historical Park</a></h2>
@@ -525,10 +557,10 @@
               <a href="./museum-of-flight.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Museum_of_Flight_-_013-400.jpg" alt="Aircraft displayed in the Great Gallery at the Museum of Flight" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Museum_of_Flight_-_013.jpg">cascadevideoproductions</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./museum-of-flight.html">Museum of Flight</a></h2>
@@ -546,10 +578,10 @@
               <a href="./museum-of-history-and-industry-mohai.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/MOHAI_Armory_building_at_Lake_Union_Park_west_side-400.jpg" alt="MOHAI Armory building at Lake Union Park" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:MOHAI_Armory_building_at_Lake_Union_Park_west_side.jpg">Dennis Bratland</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./museum-of-history-and-industry-mohai.html">Museum of History &amp; Industry (MOHAI)</a></h2>
@@ -567,10 +599,10 @@
               <a href="./museum-of-pop-culture.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/EMPPano11-400.jpg" alt="Frank Gehry-designed Museum of Pop Culture at Seattle Center" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:EMPPano11.jpg">Cacophony</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./museum-of-pop-culture.html">Museum of Pop Culture</a></h2>
@@ -588,10 +620,10 @@
               <a href="./olympic-sculpture-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Olympic_Sculpture_Park_Seattle_WA_-_panoramio-400.jpg" alt="Olympic Sculpture Park on the Seattle waterfront" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Olympic_Sculpture_Park_Seattle_WA_-_panoramio.jpg">Chanilim714</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./olympic-sculpture-park.html">Olympic Sculpture Park</a></h2>
@@ -609,10 +641,10 @@
               <a href="./original-starbucks.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/first-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Starbucks_street_musician-400.jpg" alt="Street musician outside the original Starbucks at Pike Place Market" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starbucks_street_musician.jpg" target="_blank" rel="noopener">John Anderson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starbucks_street_musician.jpg">John Anderson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./original-starbucks.html">Original Starbucks</a></h2>
@@ -630,7 +662,7 @@
               <a href="./pike-place-market.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/pike-place-market/pike-place-thumbnail-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/pike-place-market-hero-400.jpg" alt="Public Market Center sign and clock at Pike Place Market" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
             <p class="caption"></p>
@@ -650,10 +682,10 @@
               <a href="./pioneer-square.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/1556540024_5ac3887126_o-400.jpg" alt="Tree-lined plaza in Pioneer Square" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://www.flickr.com/photos/rodefeld/1556540024/">Cord Rodefeld</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Flickr; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./pioneer-square.html">Pioneer Square</a></h2>
@@ -671,10 +703,10 @@
               <a href="./seattle-aquarium.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-400.jpg" alt="Large underwater viewing window at the Seattle Aquarium" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_2025d.jpg">Antony-22</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./seattle-aquarium.html">Seattle Aquarium</a></h2>
@@ -692,10 +724,10 @@
               <a href="./seattle-art-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/SArt_Museum_8609-400.jpg" alt="Seattle Art Museum at First Avenue and Union Street" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:SArt_Museum_8609.jpg">Chris Light</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./seattle-art-museum.html">Seattle Art Museum</a></h2>
@@ -710,10 +742,31 @@
           <section>
           <div class="flex">
             <div class="city-location-card-image">
+              <a href="./seattle-asian-art-museum.html">
+              <img
+                class="trail-img"
+                src="https://images.reduxtraveler.com/Asian_Art_Museum,_SAM-400.jpg" alt="Art Deco facade of the Seattle Asian Art Museum in Volunteer Park" width="400" height="300" loading="lazy" decoding="async"
+              />
+            </a>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Asian_Art_Museum,_SAM.jpg">Ɱ</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            </div>
+            <div class="trail-description">
+              <h2 class="navy"><a href="./seattle-asian-art-museum.html">Seattle Asian Art Museum</a></h2>
+              <div class="rating"><span class="star" aria-hidden="true">&#9733;</span><span class="visually-hidden">Rating:</span> 5.0</div>
+              <p>
+                <!--wiki-->Art Deco museum in Volunteer Park showcasing art from across Asia, from ancient sculpture and ceramics to contemporary works.
+              </p>
+            </div>
+          </div>
+          </section>
+
+          <section>
+          <div class="flex">
+            <div class="city-location-card-image">
               <a href="./seattle-great-wheel.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/great-wheel/Seattle_Great_Wheel-400.jpg" alt="griffith-observatory" width="400" height="300"
+                src="https://images.reduxtraveler.com/seattle-great-wheel-hero-400.jpg" alt="Seattle Great Wheel against a blue sky" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_Great_Wheel.jpg">N i c o l a</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -733,10 +786,10 @@
               <a href="./seattle-public-library-central-library.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seattle_Library_01-400.jpg" alt="Glass and steel exterior of the Seattle Central Library" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_Library_01.jpg">Ɱ</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./seattle-public-library-central-library.html">Seattle Public Library - Central Library</a></h2>
@@ -754,10 +807,10 @@
               <a href="./sky-view-observatory.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seattle_skyline_2021-400.jpg" alt="Seattle skyline seen from the Sky View Observatory" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seattle_skyline_2021.jpg">GyozaDumpling</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./sky-view-observatory.html">Sky View Observatory</a></h2>
@@ -775,10 +828,10 @@
               <a href="./smith-tower.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Colman_Dock_%26_Smith_Tower_from_approaching_ferry_2022-07-27-400.jpg" alt="Smith Tower and Colman Dock seen from an approaching ferry" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Colman_Dock_%26_Smith_Tower_from_approaching_ferry_2022-07-27.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./smith-tower.html">Smith Tower</a></h2>
@@ -796,7 +849,7 @@
                 <a href="./space-needle.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/space-needle/Space_Needle_seen_from_Wenatchee_Ferry_on_Puget_Sound-thumbnail-400.jpg" alt="grove-farmers-market" width="400" height="300"
+                src="https://images.reduxtraveler.com/space-needle-hero-400.jpg" alt="Space Needle rising above Seattle seen from Puget Sound" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Space_Needle_seen_from_Wenatchee_Ferry_on_Puget_Sound.jpg">Rickmouser45</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -816,10 +869,10 @@
               <a href="./washington-park-arboretum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Washington_Park_Arboretum_cherry_blossoms-400.jpg" alt="Cherry blossoms at Washington Park Arboretum" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Washington_Park_Arboretum_cherry_blossoms.jpg">Hugh Millward</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./washington-park-arboretum.html">Washington Park Arboretum</a></h2>
@@ -837,10 +890,10 @@
               <a href="./wing-luke-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Wing_Luke_Museum_03-400.jpg" alt="Wing Luke Museum in the Chinatown-International District" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
-            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg" target="_blank" rel="noopener">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+            <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Wing_Luke_Museum_03.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
             </div>
             <div class="trail-description">
               <h2 class="navy"><a href="./wing-luke-museum.html">Wing Luke Museum</a></h2>
@@ -879,7 +932,7 @@
         <div class="overview-item">
         <h3 class="overview-heading">Culture and Museums</h3>
         <div class="overview-panel"><div class="overview-panel-inner">
-<p>The <a href="./museum-of-pop-culture.html">Museum of Pop Culture</a>, designed by Frank Gehry, has exhibits on music, science fiction, and pop culture, and <a href="./chihuly-garden.html">Chihuly Garden and Glass</a> displays the glass art of Dale Chihuly. The <a href="./seattle-art-museum.html">Seattle Art Museum</a>, the <a href="./museum-of-history-and-industry-mohai.html">Museum of History &amp; Industry</a>, the <a href="./burke-museum-of-natural-history-and-culture.html">Burke Museum</a>, and the <a href="./wing-luke-museum.html">Wing Luke Museum</a> of Asian Pacific American experience are major institutions. The <a href="./museum-of-flight.html">Museum of Flight</a>, near Boeing Field, is one of the largest air and space museums in the world, and the <a href="./klondike-gold-rush-national-historical-park.html">Klondike Gold Rush National Historical Park</a> has a visitor center in Pioneer Square.</p>
+<p>The <a href="./museum-of-pop-culture.html">Museum of Pop Culture</a>, designed by Frank Gehry, has exhibits on music, science fiction, and pop culture, and <a href="./chihuly-garden.html">Chihuly Garden and Glass</a> displays the glass art of Dale Chihuly. The <a href="./seattle-art-museum.html">Seattle Art Museum</a>, the <a href="./museum-of-history-and-industry-mohai.html">Museum of History &amp; Industry</a>, the <a href="./seattle-asian-art-museum.html">Seattle Asian Art Museum</a>, the <a href="./burke-museum-of-natural-history-and-culture.html">Burke Museum</a>, and the <a href="./wing-luke-museum.html">Wing Luke Museum</a> of Asian Pacific American experience are major institutions. The <a href="./museum-of-flight.html">Museum of Flight</a>, near Boeing Field, is one of the largest air and space museums in the world, and the <a href="./klondike-gold-rush-national-historical-park.html">Klondike Gold Rush National Historical Park</a> has a visitor center in Pioneer Square.</p>
         </div></div>
         </div>
         <div class="overview-item">
@@ -907,7 +960,7 @@
         
 
             <div class="article-grid">
-                       <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/seattle/Seattle_at_Night,_from_Kerry_Park_(8038241068)-1000.jpg" alt="hollywood-blvd" style="aspect-ratio: auto 4 / 3" />
+                       <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Seattle_at_Night,_from_Kerry_Park_(8038241068)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Seattle skyline and the Space Needle at night from Kerry Park" />
               <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Seattle_at_Night,_from_Kerry_Park_(8038241068).jpg" target="_blank" rel="noopener">InSapphoWeTrust from Los Angeles, California, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
                

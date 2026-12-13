@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/mount-rainier-national-park/paradise.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,31 @@
         </ol>
       </nav>
     </div>
-    <div id="paradise-wa-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/paradise-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/paradise-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/paradise-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/paradise-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/paradise-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/paradise-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/paradise-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/paradise-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/paradise-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/paradise-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/paradise-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/paradise-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/paradise-hero-1600.jpg 1600w"
+                alt="Paradise" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_-_Paradise_-_Dead_Horse_Creek_Trail_-_August_2014_-_01.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -267,7 +308,7 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
                   <a href="./bench-and-snow-lakes-trail.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/mount-rainier-national-park/bench-and-snow-lakes-trail/Mt_Rainier_reflecting_in_Bench_Lake._Early_September_2015._(50204798af164f1da1e9bf3e2546cfe9)-400.jpg" alt="broad" width="400" height="300"
+                    src="https://images.reduxtraveler.com/Mt_Rainier_reflecting_in_Bench_Lake._Early_September_2015._(50204798af164f1da1e9bf3e2546cfe9)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
                   /></a>
                 </div>
                 <div class="trail-description">
@@ -288,7 +329,7 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
                   <a href="./grove-of-the-patriarchs-trail.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge-400.jpg" alt="getty-villa" width="400" height="300"
+                    src="https://images.reduxtraveler.com/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge-400.jpg" alt="getty-villa" width="400" height="300" loading="lazy" decoding="async"
                   /></a>
                 </div>
               <div class="trail-description">
@@ -309,7 +350,7 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
                 <a href="./narada-falls.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/mount-rainier-national-park/narada-falls/Narada_Falls,_Mount_Rainier_National_Park,_equirectangular_panorama_02-hero-400.jpg" alt="griffith-observatory" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Narada_Falls,_Mount_Rainier_National_Park,_equirectangular_panorama_02-hero-400.jpg" alt="griffith-observatory" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               </div>
@@ -330,7 +371,7 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
                   <a href="./nisqually-vista-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/mount-rainier-national-park/nisqually-vista-trail/Mt_Rainier_Panorama_from_the_south-hero-400.jpg" alt="grove-farmers-market" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Mt_Rainier_Panorama_from_the_south-hero-400.jpg" alt="grove-farmers-market" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               </div>
@@ -352,7 +393,7 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
                 <a href="./skyline-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/mount-rainier-national-park/skyline-trail/Mt_Rainier_Skyline_Trail_2017_05-400.jpg" alt="broad" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Mt_Rainier_Skyline_Trail_2017_05-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               </div>
@@ -375,10 +416,10 @@ This loop from the lower parking lot leads to views of the Nisqually Glacier and
               </div>
           
               <div class="article-grid">
-                        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/paradise/Mount_Rainier_-_Paradise,_August_2014_-_03-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Mount_Rainier_-_Paradise,_August_2014_-_03-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Mount Rainier Paradise, August 2014 03" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_-_Paradise,_August_2014_-_03.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/paradise/Mount_Rainier_-_Paradise_Meadow_in_July_02-1000.jpg" style="aspect-ratio: auto 4 / 3" /><figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_-_Paradise_Meadow_in_July_02.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+                  <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Mount_Rainier_-_Paradise_Meadow_in_July_02-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Mount Rainier Paradise Meadow in July 02" /><figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_-_Paradise_Meadow_in_July_02.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
               </div>
       <!-- main -->

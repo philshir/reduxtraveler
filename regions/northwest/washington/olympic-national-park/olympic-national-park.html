@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/olympic-national-park/olympic-national-park.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +139,31 @@
         </ol>
       </nav>
     </div>
-    <div id="hurricane-ridge-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/hurricane-ridge-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/hurricane-ridge-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/hurricane-ridge-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/hurricane-ridge-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/hurricane-ridge-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/hurricane-ridge-hero-1600.jpg 1600w"
+                alt="Olympic National Park" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hurricane_Ridge_panorama_2.jpg">Dllu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Cropped and Image Size Adjusted</p>
     </div></div>
     </header>
@@ -308,7 +349,7 @@
               <a href="./elwha-river.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/washington/olympic-national-park/elwha-river/Elwha_River_-_Humes_Ranch_Area2-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Elwha_River_-_Humes_Ranch_Area2-400.jpg" width="400" height="300" loading="lazy" decoding="async"
               />
             </a>
             <p class="caption">
@@ -332,7 +373,7 @@
                   <a href="./hoh-rain-forest.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/olympic-national-park/hoh-rain-forest/hoh-rain-forest-hero-400.jpg" width="400" height="300"
+                    src="https://images.reduxtraveler.com/hoh-rain-forest-hero-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                   />
                 </a>
                  <p class="caption"></p>
@@ -352,7 +393,7 @@
                 <a href="./hurricane-ridge.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/olympic-national-park/hurricane-ridge/Hurricane_Ridge_panorama_2-thumbnail-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Hurricane_Ridge_panorama_2-thumbnail-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               </div>
@@ -371,7 +412,7 @@
                   <a href="./kalaloch-and-ruby-beach.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/olympic-national-park/ruby-beach/Ruby_Beach,_Olympic_National_Park,_on_a_Late_September_Afternoon-thumbnail-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Ruby_Beach,_Olympic_National_Park,_on_a_Late_September_Afternoon-thumbnail-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               <p class="caption">
@@ -395,7 +436,7 @@
                 <a href="./lake-crescent.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/olympic-national-park/lake-crescent/Lake_Crescent_spring-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Lake_Crescent_spring-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               <p class="caption">
@@ -419,7 +460,7 @@
                 <a href="./lake-cushman.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/olympic-national-park/lake-cushman/Lake_Cushman_Pano-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Lake_Cushman_Pano-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                 />
               </a>
               <p class="caption">
@@ -443,7 +484,7 @@
                   <a href="./marymere-falls.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/washington/olympic-national-park/marymere-falls/Marymere_Falls_2022-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Marymere_Falls_2022-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                 /></a>
                 <p class="caption">
               
@@ -466,7 +507,7 @@
                   <a href="./mora-and-rialto-beach.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/olympic-national-park/rialto-beach/Olympic_Rialto_Beach_28-400.jpg" width="400" height="300"
+                    src="https://images.reduxtraveler.com/Olympic_Rialto_Beach_28-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                   />
                 </a>
                  <p class="caption">
@@ -488,7 +529,7 @@
                   <a href="./ozette.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/olympic-national-park/ozette/Lake_Ozette-flickr-3028149782-thumbnail-400.jpg" width="400" height="300"
+                    src="https://images.reduxtraveler.com/Lake_Ozette-flickr-3028149782-thumbnail-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                   />
                 </a>
                  <p class="caption">
@@ -509,7 +550,7 @@
                   <a href="./quinault.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/olympic-national-park/quinault/Lake_Quinault_Mist-thumbnail-400.jpg" width="400" height="300"
+                    src="https://images.reduxtraveler.com/Lake_Quinault_Mist-thumbnail-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                   />
                 </a>
                  <p class="caption">
@@ -530,7 +571,7 @@
                   <a href="./sol-duc-valley.html">
                   <img
                     class="trail-img"
-                    src="../../../../resources/images/washington/olympic-national-park/sol-duc-valley/Sol_Duc_River-thumbnail-400.jpg" width="400" height="300"
+                    src="https://images.reduxtraveler.com/Sol_Duc_River-thumbnail-400.jpg" width="400" height="300" loading="lazy" decoding="async"
                   />
                 </a>
                  <p class="caption">
@@ -549,13 +590,13 @@
               </div>
          
               <div class="article-grid">
-                      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/olympic-national-park/olympic-sign-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                      <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/olympic-sign-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="olympic sign" />
       <figcaption class="cap"></figcaption></figure>
 
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/olympic-national-park/olympic-road-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+              <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/olympic-road-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="olympic road" />
           <figcaption class="cap"></figcaption></figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/olympic-national-park/olympic-lake-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                  <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/olympic-lake-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="olympic lake" />
           <figcaption class="cap"></figcaption></figure>
 
               </div>

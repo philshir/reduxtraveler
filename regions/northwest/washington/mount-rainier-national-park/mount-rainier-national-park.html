@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/mount-rainier-national-park/mount-rainier-national-park.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +139,31 @@
         </ol>
       </nav>
     </div>
-    <div id="sourdough-ridge-trail-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/sourdough-ridge-trail-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/sourdough-ridge-trail-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/sourdough-ridge-trail-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/sourdough-ridge-trail-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/sourdough-ridge-trail-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/sourdough-ridge-trail-hero-1600.jpg 1600w"
+                alt="Mount Rainier National Park" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:Sourdough_Ridge_-_30099232047.jpg">Mount Rainier National ParkS</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -148,7 +189,7 @@
             <a href="./alta-vista-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/alta-vista-trail/A_View_from_Paradise_(6997802213)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/A_View_from_Paradise_(6997802213)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -172,7 +213,7 @@
             <a href="./bench-and-snow-lakes-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/bench-and-snow-lakes-trail/Mt_Rainier_reflecting_in_Bench_Lake._Early_September_2015._(50204798af164f1da1e9bf3e2546cfe9)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mt_Rainier_reflecting_in_Bench_Lake._Early_September_2015._(50204798af164f1da1e9bf3e2546cfe9)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -195,7 +236,7 @@
               <a href="./box-canyon.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/box-canyon/Box_Canyon_of_the_Cowlitz,_Mount_Rainier_National_Park_01-400.jpg" alt="getty-museum" width="400" height="300"
+              src="https://images.reduxtraveler.com/Box_Canyon_of_the_Cowlitz,_Mount_Rainier_National_Park_01-400.jpg" alt="getty-museum" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -217,7 +258,7 @@
             <a href="./burroughs-mountain-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/burroughs-mountain-trail/First_Burroughs_mountain_-_Flickr_-_brewbooks-400.jpg" alt="getty-villa" width="400" height="300"
+              src="https://images.reduxtraveler.com/First_Burroughs_mountain_-_Flickr_-_brewbooks-400.jpg" alt="getty-villa" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -240,7 +281,7 @@
             <a href="./carbon-glacier-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/carbon-glacier-trail/Carbon_Glacier-400.jpg" alt="griffith-observatory" width="400" height="300"
+              src="https://images.reduxtraveler.com/Carbon_Glacier-400.jpg" alt="griffith-observatory" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -263,7 +304,7 @@
               <a href="./fremont-lookout.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/fremont-lookout/Leaving_Fremont_Lookout_-_Flickr_-_brewbooks-400.jpg" alt="grove-farmers-market" width="400" height="300"
+              src="https://images.reduxtraveler.com/Leaving_Fremont_Lookout_-_Flickr_-_brewbooks-400.jpg" alt="grove-farmers-market" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -287,7 +328,7 @@
             <a href="./frozen-lake.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/frozen-lake/People_hiking_on_Burroughs_Mountain_and_Wonderland_trails_near_Frozen_Lake._(45ce5397e27a42acbb4807f0afb7e411)-400.jpg" alt="hollywood-sign" width="400" height="300"
+              src="https://images.reduxtraveler.com/People_hiking_on_Burroughs_Mountain_and_Wonderland_trails_near_Frozen_Lake._(45ce5397e27a42acbb4807f0afb7e411)-400.jpg" alt="hollywood-sign" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           </div>
@@ -309,7 +350,7 @@
             <a href="./glacier-basin-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/glacier-basin-trail/Mt_Rainier_Glacier_Basin_Trail_2017_04-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mt_Rainier_Glacier_Basin_Trail_2017_04-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -333,7 +374,7 @@
             <a href="./grove-of-the-patriarchs-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -356,7 +397,7 @@
               <a href="./ipsut-creek.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/ipsut-creek/Ipsut_Falls_and_Ipsut_Creek_-_Flickr_-_brewbooks-400.jpg" alt="getty-museum" width="400" height="300"
+              src="https://images.reduxtraveler.com/Ipsut_Falls_and_Ipsut_Creek_-_Flickr_-_brewbooks-400.jpg" alt="getty-museum" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -379,7 +420,7 @@
             <a href="./longmire.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/longmire/Longmire_Administration_Building_(2015)-400.jpg" alt="getty-villa" width="400" height="300"
+              src="https://images.reduxtraveler.com/Longmire_Administration_Building_(2015)-400.jpg" alt="getty-villa" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -401,7 +442,7 @@
             <a href="./mount-rainier.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/Mount_Rainier_panorama_2-hero-400.jpg" alt="griffith-observatory"
+              src="https://images.reduxtraveler.com/Mount_Rainier_panorama_2-hero-400.jpg" alt="griffith-observatory" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -423,7 +464,7 @@
               <a href="./mowich-lake.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/mowich-lake/Mowich_Lake_(2014-07-11),_03-400.jpg" alt="grove-farmers-market" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mowich_Lake_(2014-07-11),_03-400.jpg" alt="grove-farmers-market" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -446,7 +487,7 @@
             <a href="./narada-falls.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/narada-falls/Narada_Falls,_Mount_Rainier_National_Park,_equirectangular_panorama_02-hero-400.jpg" alt="hollywood-sign" width="400" height="300"
+              src="https://images.reduxtraveler.com/Narada_Falls,_Mount_Rainier_National_Park,_equirectangular_panorama_02-hero-400.jpg" alt="hollywood-sign" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           </div>
@@ -467,7 +508,7 @@
             <a href="./nisqually-vista-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/nisqually-vista-trail/Mt_Rainier_Panorama_from_the_south-hero-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mt_Rainier_Panorama_from_the_south-hero-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -491,7 +532,7 @@
             <a href="./paradise.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/paradise/Mount_Rainier_-_Paradise_-_Dead_Horse_Creek_Trail_-_August_2014_-_01-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mount_Rainier_-_Paradise_-_Dead_Horse_Creek_Trail_-_August_2014_-_01-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -514,7 +555,7 @@
             <a href="./pinnacle-peak.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/pinnacle-peak/Pinnacle_Peak-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Pinnacle_Peak-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -538,7 +579,7 @@
             <a href="./reflection-lakes.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/reflection-lakes/Mt_Rainier_&_Reflection_Lakes_(8082913563)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mt_Rainier_%26_Reflection_Lakes_(8082913563)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -561,7 +602,7 @@
             <a href="./skyline-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/skyline-trail/Mt_Rainier_Skyline_Trail_2017_05-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Mt_Rainier_Skyline_Trail_2017_05-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -585,7 +626,7 @@
             <a href="./sourdough-ridge-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/sourdough-ridge-trail/Sourdough_Ridge_-_30099232047-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Sourdough_Ridge_-_30099232047-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -609,7 +650,7 @@
             <a href="./spray-park-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/spray-park-trail/Hiking_In_Spray_Park_(39679234)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Hiking_In_Spray_Park_(39679234)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -633,7 +674,7 @@
             <a href="./steamboat-prow.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/steamboat-prow/Steamboat_Prow_5869-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Steamboat_Prow_5869-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -657,7 +698,7 @@
             <a href="./summerland-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/summerland-trail/Summerland_(Mount_Rainier_National_Park)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Summerland_(Mount_Rainier_National_Park)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -681,7 +722,7 @@
             <a href="./sunrise-visitor-center.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/sunrise-visitor-center/Sunrise_Visitor_Center_in_front_of_Mount_Rainier_(9b89d246-0ee7-4d61-af4d-2d1b7a37291a)-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Sunrise_Visitor_Center_in_front_of_Mount_Rainier_(9b89d246-0ee7-4d61-af4d-2d1b7a37291a)-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -704,7 +745,7 @@
             <a href="./tolmie-peak-lookout-trail.html">
             <img
               class="trail-img"
-              src="../../../../resources/images/washington/mount-rainier-national-park/tolmie-peak-lookout-trail/Tolmie_Peak-400.jpg" alt="broad" width="400" height="300"
+              src="https://images.reduxtraveler.com/Tolmie_Peak-400.jpg" alt="broad" width="400" height="300" loading="lazy" decoding="async"
             />
           </a>
           <p class="caption">
@@ -817,16 +858,16 @@
 
     
       <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/Mount_Rainier_6909h-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Mount_Rainier_6909h-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Mount Rainier 6909h" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_6909h.JPG">Walter Siegmund</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/mt-rainer-overlook-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+              <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/mt-rainer-overlook-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="mt rainer overlook" />
       <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/mt-rainer-valley-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+              <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/mt-rainer-valley-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="mt rainer valley" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/Wildflower_Meadow_(6997737191)-(2)--1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                  <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Wildflower_Meadow_(6997737191)-(2)--1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Wildflower Meadow (2)" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Wildflower_Meadow_(6997737191).jpg">Mount Rainier National Park from Ashford, WA, United States</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
       </div>

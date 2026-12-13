@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/mount-rainier-national-park/ipsut-creek.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,31 @@
         </ol>
       </nav>
     </div>
-    <div id="ipsut-creek-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/ipsut-creek-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/ipsut-creek-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/ipsut-creek-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/ipsut-creek-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/ipsut-creek-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/ipsut-creek-hero-1600.jpg 1600w"
+                alt="Ipsut Creek" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:Ipsut_Falls_and_Ipsut_Creek_-_Flickr_-_brewbooks.jpg">brewbooks from near Seattle, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -189,7 +230,7 @@ America the Beautiful and other federal recreation passes accepted
       
 
 <div class="article-grid">
-      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/ipsut-creek/Ipsut_Creek,_Mount_Rainier_National_Park-1000.jpg" style="aspect-ratio: auto 4 / 3" /><figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Ipsut_Creek,_Mount_Rainier_National_Park._-_Flickr_-_brewbooks.jpg">brewbooks from near Seattle, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+      <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Ipsut_Creek,_Mount_Rainier_National_Park-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Ipsut Creek, Mount Rainier National Park" /><figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Ipsut_Creek,_Mount_Rainier_National_Park._-_Flickr_-_brewbooks.jpg">brewbooks from near Seattle, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
         </div>
 
       <!-- main -->

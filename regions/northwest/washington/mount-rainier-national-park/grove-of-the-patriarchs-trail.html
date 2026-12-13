@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,31 @@
         </ol>
       </nav>
     </div>
-    <div id="grove-patriarchs-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/grove-of-the-patriarchs-trail-hero-1600.jpg 1600w"
+                alt="Grove of the Patriarchs Trail" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <b>© Steven Pavlov</b>&nbsp;/&nbsp;<a href="/wiki/User:Senapa" title="User:Senapa">http://commons.wikimedia.org/wiki/User:Senapa</a>; Image Size Adjusted</p>
     </div></div>
@@ -188,16 +229,16 @@ America the Beautiful and other federal recreation passes accepted
 </div>
 
         <div class="article-grid">
-          <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/Grove_of_the_Patriarchs_(14677354034)-750.jpg" style="aspect-ratio: auto 3 / 4" />
+          <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Grove_of_the_Patriarchs_(14677354034)-750.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="Grove of the Patriarchs" />
             <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Grove_of_the_Patriarchs_(14677354034).jpg">Mount Rainier National Park from Ashford, WA, United States</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-            <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge_—_007-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_footbridge_—_007-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="MRNP — Grove of the Patriarchs Nature Trail footbridge — 007" />
               <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:MRNP_%E2%80%94_Grove_of_the_Patriarchs_Nature_Trail_footbridge_%E2%80%94_007.jpg">Nonsequiturlass from Seattle, WA, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-            <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_—_001-750.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 3 / 4" />
+            <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/MRNP_—_Grove_of_the_Patriarchs_Nature_Trail_—_001-750.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="MRNP — Grove of the Patriarchs Nature Trail — 001" />
               <figcaption class="cap"></figcaption><b>© Steven Pavlov</b>&nbsp;/&nbsp;<a href="/wiki/User:Senapa" title="User:Senapa">http://commons.wikimedia.org/wiki/User:Senapa</a>; Image Size Adjusted</figure>
 
-              <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/washington/mount-rainier-national-park/grove-of-the-patriarchs-trail/Waterfall_near_Grove_of_the_Patriarchs_trail_(6089850715)-750.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 3 / 4" />
+              <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Waterfall_near_Grove_of_the_Patriarchs_trail_(6089850715)-750.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="Waterfall near Grove of the Patriarchs trail" />
                 <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Waterfall_near_Grove_of_the_Patriarchs_trail_(6089850715).jpg">KimonBerlin</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
      
               </div>

@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/steptoe-butte-state-park.html">
     <link href="../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +139,31 @@
         </ol>
       </nav>
     </div>
-    <div id="steptoe-butte-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/steptoe-butte-state-park-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/steptoe-butte-state-park-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/steptoe-butte-state-park-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/steptoe-butte-state-park-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/steptoe-butte-state-park-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/steptoe-butte-state-park-hero-1600.jpg 1600w"
+                alt="Steptoe Butte State Park" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:03-39-16,_steptoe_butte_-_panoramio.jpg">David Dugan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -265,19 +306,19 @@ A trail near the base explores the butte's slopes and fields. It is quiet and go
               </div>
          
               <div class="article-grid">
-                      <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/steptoe-butte-state-park/01-10-04,_steptoe_butte_-_panoramio-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+                      <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/01-10-04,_steptoe_butte_-_panoramio-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="01 10 04, steptoe butte panoramio" />
       <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:01-10-04,_steptoe_butte_-_panoramio.jpg">David Dugan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/steptoe-butte-state-park/02-13-03,_steptoe_butte_-_panoramio-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
+                <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/02-13-03,_steptoe_butte_-_panoramio-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="02 13 03, steptoe butte panoramio" />
                   <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:02-13-03,_steptoe_butte_-_panoramio.jpg">David Dugan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/steptoe-butte-state-park/04-23-10-steptoe-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
+                  <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/04-23-10-steptoe-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="04 23 10 steptoe" />
                     <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:04-23-10-steptoe.jpg">Dsdugan</a>, CC0, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                    <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/steptoe-butte-state-park/Eastern_view_of_the_Palouse_from_Steptoe_Butte,_July_2022-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
+                    <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Eastern_view_of_the_Palouse_from_Steptoe_Butte,_July_2022-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Eastern view of the Palouse from Steptoe Butte, July 2022" />
                       <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Eastern_view_of_the_Palouse_from_Steptoe_Butte,_July_2022.jpg">SounderBruce</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                      <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/steptoe-butte-state-park/Farm_Land_(221580927)-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
+                      <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Farm_Land_(221580927)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Farm Land" />
                         <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Farm_Land_(221580927).jpeg">Dana Hutchinson</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
                   </div>
       <!-- main -->

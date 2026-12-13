@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/beacon-rock-state-park.html">
     <link href="../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,32 @@
         </ol>
       </nav>
     </div>
-    <div id="beacon-rock-sp-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Beacon_Rock_07-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Beacon_Rock_07-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Beacon_Rock_07-400.avif 400w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-800.avif 800w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Beacon_Rock_07-800.jpg"
+                srcset="https://images.reduxtraveler.com/Beacon_Rock_07-400.jpg 400w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-800.jpg 800w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Beacon_Rock_07-1600.jpg 1600w"
+                alt="Beacon Rock State Park
+" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Beacon_Rock_State_Park_in_August_2021_18.jpg">cascadevideoproductions</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -270,12 +312,18 @@ This portion of the Hamilton Mountain route leads to Hardy and Rodney Falls and 
               </div>
 
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_23-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_04-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_27-1000.jpg" alt="Wall Drug Entrance" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/2023-05-06,_Beacon_Rock_State_Park,_01-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="2023 05 06, Beacon Rock State Park, 01" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/A_Mazamas_class_snowshoes_down_Hardy_Ridge_in_Beacon_Rock_State_Park-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="A Mazamas class snowshoes down Hardy Ridge in Beacon Rock State Park" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Columbia_River_seen_from_a_railed_trail_landing,_Beacon_Rock_State_Park-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Columbia River seen from a railed trail landing, Beacon Rock State Park" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Columbia_River_valley_seen_past_the_trail_railing,_Beacon_Rock_State_Park-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Columbia River valley seen past the trail railing, Beacon Rock State Park" />
+              <figcaption class="cap"></figcaption></figure>
+
                         </div>
       <!-- main -->
     </main>

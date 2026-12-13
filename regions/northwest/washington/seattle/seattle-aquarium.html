@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/seattle/seattle-aquarium.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,9 +139,33 @@
         </ol>
       </nav>
     </div>
-    <div id="amazon-spheres-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-400.avif 400w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-800.avif 800w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-800.jpg"
+                srcset="https://images.reduxtraveler.com/Seattle_Aquarium_2025d-400.jpg 400w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-800.jpg 800w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Seattle_Aquarium_2025d-1600.jpg 1600w"
+                alt="Large underwater viewing window at the Seattle Aquarium" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
-        <a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_05.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
+        <a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_2025d.jpg">Antony-22</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
  <main class="article-main" id="main" tabindex="-1">
@@ -206,8 +247,18 @@ The aquarium sits along Seattle's revitalized waterfront promenade.
 </div>
            
           <div class="article-grid">
-                    <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/washington/seattle/amazon-spheres/Amazon_Spheres_common_area_201901-750wPortrait.jpg" alt="Wall Drug Hallway" style="aspect-ratio: auto 3 / 4" />
-          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Amazon_Spheres_common_area_201901.jpg">Evan Chakroff</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Seattle_Aquarium_2025a-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Seattle Aquarium building on the waterfront" />
+              <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_2025a.jpg">Antony-22</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Seattle_Aquarium_2025c-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Ocean Pavilion exhibit hall at the Seattle Aquarium" />
+              <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_2025c.jpg">Antony-22</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Seattle_Aquarium_2025f-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Seattle Aquarium entrance on the waterfront promenade" />
+              <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_2025f.jpg">Antony-22</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Seattle_Aquarium_Ocean_Pavilion_view_from_the_south,_Sept._2024-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Ocean Pavilion of the Seattle Aquarium viewed from Alaskan Way" />
+              <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Seattle_Aquarium_Ocean_Pavilion_view_from_the_south,_Sept._2024.jpg">SounderBruce</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
 
           </div>
       <!-- main -->

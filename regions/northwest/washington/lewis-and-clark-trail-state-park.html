@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/lewis-and-clark-trail-state-park.html">
     <link href="../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +139,31 @@
         </ol>
       </nav>
     </div>
-    <div id="leavenworth-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-400.avif 400w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-800.avif 800w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-800.jpg"
+                srcset="https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-400.jpg 400w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-800.jpg 800w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Lewis_and_Clark_State_Park_Washington_01-1600.jpg 1600w"
+                alt="Lewis &amp; Clark Trail State Park" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:Leavenworth,_WA_-_Front_Street_02.jpg">Joe Mabel</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -259,18 +300,8 @@ A short path circles the campground and picnic area. It is a relaxed stroll for 
 </div>
          
               <div class="article-grid">
-                   <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/leavenworth-wa/Leavenworth,_WA_-_Front_Street_03-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Leavenworth,_WA_-_Front_Street_03.jpg">Joe Mabel</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-      
-                <figure class="third-party-img"><img class="deco-img portrait" src="../../../resources/images/washington/leavenworth-wa/Leavenworth,_WA_-_Hotel_Europa-750.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 3 / 4" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Leavenworth,_WA_-_Hotel_Europa.jpg">Joe Mabel</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/leavenworth-wa/Leavenworth_Der_Man_Shoppe-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Leavenworth_Der_Man_Shoppe.jpg">Miscellaneous contributor</a>, CC0, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                    <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/washington/leavenworth-wa/Leavenworth_Nutcracker_Museum_Entry_Sign-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
-                      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Leavenworth_Nutcracker_Museum_Entry_Sign.jpg">Miscellaneous contributor</a>, CC0, via Wikimedia Commons; Image Size Adjusted</figure>
-         
                   </div>
       <!-- main -->
     </main>

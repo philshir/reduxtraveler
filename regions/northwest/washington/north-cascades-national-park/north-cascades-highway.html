@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/north-cascades-national-park/north-cascades-highway.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,31 @@
         </ol>
       </nav>
     </div>
-    <div id="north-cascades-highway-hero" class="hero"><div class="hero-caption-container caption-stack">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-400.avif 400w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-800.avif 800w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-800.jpg"
+                srcset="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-400.jpg 400w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-800.jpg 800w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_the_North_Cascades_Highway-1600.jpg 1600w"
+                alt="North Cascades Highway / Washington State Route 20" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container caption-stack">
       <p class="caption"><span class="caption-title">Grinnell Point and Swiftcurrent Lake from the Many Glacier Hotel</span></p>
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lakeside_View_(11415064175).jpg">Jeff P from Berkeley, CA, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -214,7 +255,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
             <div class="city-location-card-image">
                   <img
                     class="trail-img"
-                    src="../../../../../resources/images/californiaOne/LAOne/getty-villa/getty-villa-thumbnail-400.jpg" alt="getty-villa"
+                    src="https://images.reduxtraveler.com/diablo-lake-hero-400.jpg" alt="Diablo Lake Overlook" loading="lazy" decoding="async"
                   />
                 </div>
               <div class="trail-description">
@@ -233,7 +274,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
             <div class="city-location-card-image">
                   <img
                     class="trail-img"
-                    src="../../../../../resources/images/californiaOne/LAOne/grove-farmers/grove-farmers-market-thumbnail-400.jpg" alt="grove-farmers-market"
+                    src="https://images.reduxtraveler.com/gorge-powerhouse-hero-400.jpg" alt="Gorge Powerhouse" loading="lazy" decoding="async"
                   />
                 </div>
                 <div class="trail-description">
@@ -252,7 +293,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
                 <a href="./ladder-creek-falls.html">
                 <img
                   class="trail-img"
-                  src="../../../../../resources/images/californiaOne/LAOne/broad/broad-thumbnail-400.jpg" alt="broad"
+                  src="https://images.reduxtraveler.com/happy-creek-forest-walk-hero-400.jpg" alt="Happy Creek Forest Walk" loading="lazy" decoding="async"
                 />
               </a>
               </div>
@@ -276,7 +317,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
                   <a href="./ladder-creek-falls.html">
                   <img
                     class="trail-img"
-                    src="../../../../../resources/images/californiaOne/LAOne/broad/broad-thumbnail-400.jpg" alt="broad"
+                    src="https://images.reduxtraveler.com/newhalem-hero-400.jpg" alt="Newhalen" loading="lazy" decoding="async"
                   />
                 </a>
                 </div>
@@ -300,7 +341,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
                   <a href="./ladder-creek-falls.html">
                   <img
                     class="trail-img"
-                    src="../../../../../resources/images/californiaOne/LAOne/broad/broad-thumbnail-400.jpg" alt="broad"
+                    src="https://images.reduxtraveler.com/thunder-creek-trail-hero-400.jpg" alt="Thunder Creek and Park Creek Trails" loading="lazy" decoding="async"
                   />
                 </a>
                 </div>
@@ -324,7 +365,7 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
                   <a href="./ladder-creek-falls.html">
                   <img
                     class="trail-img"
-                    src="../../../../../resources/images/californiaOne/LAOne/broad/broad-thumbnail-400.jpg" alt="broad"
+                    src="https://images.reduxtraveler.com/washington-pass-hero-400.jpg" alt="Washington Pass Overlook" loading="lazy" decoding="async"
                   />
                 </a>
                 </div>
@@ -347,16 +388,18 @@ The <a href="./washington-pass.html">Washington Pass Overlook</a> faces the towe
               </div>
              <!--  <div class="map"><h2 class="navy">Map of Mt Rainier National Park</h2><img src="../../../../../resources/images/californiaOne/lassenOne/lassen-volcanic-national-park-map.jpg"></div> -->
              <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img " src="../../../../resources/images/washington/north-cascades-national-park/" alt="Crater Lake Cliff"/>
-                <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-            <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/crater-lake/crater-lake-cliff-overlook-1000.jpg" alt="Crater Lake Cliff Overlook"/>
-              <p class="cap"></p><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-              <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/crater-lake/crater-lake-snoy-cliffs-1000.jpg" alt="Crater Lake Snowy Cliffs"/>
-                  <p class="cap"></p><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/crater-lake/crater-lake-tall-cliff-1000.jpg" alt="Crater Lake Tall Cliff"/>
-                      <p class="cap"></p><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                      <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/crater-lake/crater-lake-wizard-island-center-1000.jpg" alt="Crater Lake Wizard Island Center"/>
-                        <p class="cap"></p><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+            <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Cabinet_Peak_in_the_North_Cascades-750.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="Cabinet Peak in the North Cascades" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Highway_20_in_North_Cascades_(37059142835)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Highway 20 in North Cascades" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/North_Cascades_National_Park_Complex_sign-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="North Cascades National Park Complex sign" />
+              <figcaption class="cap"></figcaption></figure>
+
+            <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Silver_Star_Mountain_seen_from_North_Cascades_Highway_20-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Silver Star Mountain seen from North Cascades Highway 20" />
+              <figcaption class="cap"></figcaption></figure>
+
                  </div>
       <!-- main -->
     </main>

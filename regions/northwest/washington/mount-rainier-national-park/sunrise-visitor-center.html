@@ -17,6 +17,23 @@
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/washington/mount-rainier-national-park/sunrise-visitor-center.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
     href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +140,31 @@
         </ol>
       </nav>
     </div>
-    <div id="sunrise-visitor-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/sunrise-visitor-center-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/sunrise-visitor-center-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/sunrise-visitor-center-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/sunrise-visitor-center-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/sunrise-visitor-center-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/sunrise-visitor-center-hero-1600.jpg 1600w"
+                alt="Sunrise Visitor Center" width="1200" height="900" class="hero-img">
+            </picture>
+            <div class="hero-caption-container">
       <p class="caption">
         <a href="https://commons.wikimedia.org/wiki/File:Sunrise_Visitor_Center_in_front_of_Mount_Rainier_(9b89d246-0ee7-4d61-af4d-2d1b7a37291a).JPEG">English:  NPS Photo</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
@@ -257,12 +298,12 @@ A climb across alpine tundra to viewpoints facing the Emmons Glacier.
       </div>
 
         <div class="article-grid">
-          <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/sunrise-visitor-center/2018-06-27_spring_opening_Sunrise_(43021506672)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+          <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/2018-06-27_spring_opening_Sunrise_(43021506672)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="2018 06 27 spring opening Sunrise" />
             <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:2018-06-27_spring_opening_Sunrise_(43021506672).jpg">Mount Rainier National Park from Ashford, WA, United States</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
               
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/sunrise-visitor-center/Front_doors_of_the_Sunrise_Visitor_Center_(3aa28364-d8ec-4d8e-93ca-4e37e06f145b)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
+              <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Front_doors_of_the_Sunrise_Visitor_Center_(3aa28364-d8ec-4d8e-93ca-4e37e06f145b)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Front doors of the Sunrise Visitor Center (3aa28364 d8ec 4d8e 93ca 4e37e06f145b)" />
                 <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Front_doors_of_the_Sunrise_Visitor_Center_(3aa28364-d8ec-4d8e-93ca-4e37e06f145b).JPEG">English:  NPS Photo</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-          <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/washington/mount-rainier-national-park/sunrise-visitor-center/Stitched_shot_of_Mt_Rainier_from_near_the_Sunrise_Visitor_Center-1000.jpg" alt="Crater Lake Watchman Trail Road" style="aspect-ratio: auto 4 / 3" />
+          <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Stitched_shot_of_Mt_Rainier_from_near_the_Sunrise_Visitor_Center-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Stitched shot of Mt Rainier from near the Sunrise Visitor Center" />
             <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Stitched_shot_of_Mt_Rainier_from_near_the_Sunrise_Visitor_Center.jpg">Frank Kovalchek from Anchorage, Alaska, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
    
             </div>
