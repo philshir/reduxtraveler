@@ -16,7 +16,24 @@
     <title>Kohala Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/hawaii-big-island/kohala/kohala.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/hawaii-big-island/kohala/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/hawaii-big-island/kohala/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.avif 400w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-800.avif 800w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-800.jpg"
+                srcset="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.jpg 400w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-800.jpg 800w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -152,7 +185,7 @@
               <a href="./hapuna-beach-state-recreation-area.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/hapuna-beach-state-recreation-area/Hapuna_Beach_Hawaii_2021-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hapuna_Beach_Hawaii_2021-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hapuna_Beach_Hawaii_2021.jpg">Larry D. Moore</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -174,7 +207,7 @@
               <a href="./hokuloa-church.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/hokuloa-church/Hokuloa_Church,_Puako,_Hawaii-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hokuloa_Church,_Puako,_Hawaii-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hokuloa_Church,_Puako,_Hawaii.jpg">Yoshi Canopus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -195,7 +228,7 @@ Historic lava rock church built in the 19th century, still active today and offe
               <a href="./kapaau.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/kapaau/King_Kamehameha_the_Great-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/King_Kamehameha_the_Great-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:King_Kamehameha_the_Great.JPG">Madereugeneandrew</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -216,7 +249,7 @@ Historic lava rock church built in the 19th century, still active today and offe
               <a href="./kohala-historical-sites-state-monument.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/kohala-historical-sites-state-monument/Mookini_Luakini_Heiau-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mookini_Luakini_Heiau-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mo%27okini_Luakini_Heiau.jpg">Audrey Whitmer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -237,7 +270,7 @@ Cultural heritage site featuring ancient Hawaiian temples and the birthplace of 
               <a href="./lapakahi-state-historical-park.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/lapakahi-state-historical-park/Lapakahi3-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Lapakahi3-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lapakahi3.jpg">User:Makana Chai</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -258,7 +291,7 @@ Cultural heritage site featuring ancient Hawaiian temples and the birthplace of 
               <a href="./parker-ranch.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/parker-ranch/Parker_Ranch_(12714415555)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Parker_Ranch_12714415555-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Parker_Ranch_(12714415555).jpg">Blake Handley from Victoria, Canada</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -280,7 +313,7 @@ Cultural heritage site featuring ancient Hawaiian temples and the birthplace of 
               <a href="./puukohola-heiau-national-historic-site.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/puukohola-heiau-national-historic-site/2013-Puukohola0-Vtorov-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/2013-Puukohola0-Vtorov-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:2013-Puukohola0-Vtorov.jpg">Ivtorov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -301,7 +334,7 @@ Cultural heritage site featuring ancient Hawaiian temples and the birthplace of 
               <a href="./waikoloa-beach.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/waikoloa-beach/Hilton_Waikoloa_Village_(31735262636)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hilton_Waikoloa_Village_31735262636-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hilton_Waikoloa_Village_(31735262636).jpg">David Baron from San Francisco, California, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -323,7 +356,7 @@ Cultural heritage site featuring ancient Hawaiian temples and the birthplace of 
               <a href="./waimea.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kohala/waimea/Mamalahoa_Highway_in_Waimea-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mamalahoa_Highway_in_Waimea-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mamalahoa_Highway_in_Waimea.jpg">Yoshi Canopus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>

@@ -15,8 +15,24 @@
     <meta name="description" content="Historic coastal town once a whaling port and Hawaiian royal capital, now known for its art galleries, harborfront dining, and cultural landmarks.">
     <title>Lahaina Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/west-maui/lahaina/lahaina.html">
-    <link href="../../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="lahaina-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Lahaina_15622525458-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Lahaina_15622525458-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Lahaina_15622525458-400.avif 400w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-800.avif 800w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Lahaina_15622525458-800.jpg"
+                srcset="https://images.reduxtraveler.com/Lahaina_15622525458-400.jpg 400w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-800.jpg 800w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Lahaina_15622525458-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lahaina_(15622525458).jpg">Tony Webster from Portland, Oregon, United States</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -227,7 +266,7 @@ All year; driest and sunniest from April to October
               <a href="./lahaina-banyan-court.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/maui/lahaina/lahaina-banyan-court/Lahaina_Banyan_tree_&_market_(19459688352)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Lahaina_Banyan_tree_&_market_19459688352-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lahaina_Banyan_tree_%26_market_(19459688352).jpg">Andym5855</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -252,7 +291,7 @@ All year; driest and sunniest from April to October
               <a href="./lahaina-historic-district.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/maui/lahaina/lahaina-historic-district/Maui-Lahaina-HaleAloha-belltowerside-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Maui-Lahaina-HaleAloha-belltowerside-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui-Lahaina-HaleAloha-belltowerside.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -279,7 +318,7 @@ All year; driest and sunniest from April to October
                 <a href="./maria-lanakila-catholic-church.html">
                 <img
                   class="trail-img"
-                  src="../../../../../../resources/images/hawaii/maui/lahaina/maria-lanakila-church/HI_Maui_Lahaina07-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/HI_Maui_Lahaina07-400.jpg" width="400" height="300"
                 />
               </a>
               <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:HI_Maui_Lahaina07.jpg">PaulT (Gunther Tschuch)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -304,7 +343,7 @@ All year; driest and sunniest from April to October
                 <a href="./pioneer-inn.html">
                 <img
                   class="trail-img"
-                  src="../../../../../../resources/images/hawaii/maui/lahaina/pioneer-inn/Maui-Lahaina-PioneerInn-wide-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Maui-Lahaina-PioneerInn-wide-400.jpg" width="400" height="300"
                 />
               </a>
               <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui-Lahaina-PioneerInn-wide.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -326,7 +365,7 @@ All year; driest and sunniest from April to October
                 <a href="./waiola-church.html">
                 <img
                   class="trail-img"
-                  src="../../../../../../resources/images/hawaii/maui/lahaina/waiola-church/Maui-Lahaina-WaiolaChurch-up-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Maui-Lahaina-WaiolaChurch-up-400.jpg" width="400" height="300"
                 />
               </a>
               <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui-Lahaina-WaiolaChurch-up.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -348,7 +387,7 @@ All year; driest and sunniest from April to October
                 <a href="./wo-hing-temple-museum.html">
                 <img
                   class="trail-img"
-                  src="../../../../../../resources/images/hawaii/maui/lahaina/wo-hing-temple-museum/Wo_Hing_Temple-400.jpg" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Wo_Hing_Temple-400.jpg" width="400" height="300"
                 />
               </a>
               <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Wo_Hing_Temple.JPG">293.xx.xxx.xx</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -368,16 +407,18 @@ All year; driest and sunniest from April to October
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/maui/lahaina/HI_Maui_Lahaina17-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:HI_Maui_Lahaina17.jpg">PaulT (Gunther Tschuch)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/HI_Maui_Lahaina17-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:HI_Maui_Lahaina17.jpg">PaulT (Gunther Tschuch)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img portrait" src="../../../../../../resources/images/hawaii/maui/lahaina/Lahaina_flood_control_project_and_bypass_bridge-750.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_flood_control_project_and_bypass_bridge.jpg">Dicklyon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/maui/lahaina/Lahaina_panorama-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_panorama.jpg">Piotrjp</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                        <figure class="third-party-img"><img class="deco-img portrait" src="../../../../../../resources/images/hawaii/maui/lahaina/Lahaina_town_at_night_Maui_(45690017512)-750.jpg" style="aspect-ratio: auto 3 / 4" />
-                          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_town_at_night_Maui_(45690017512).jpg">dronepicr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Lahaina_flood_control_project_and_bypass_bridge-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_flood_control_project_and_bypass_bridge.jpg">Dicklyon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Lahaina_panorama-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_panorama.jpg">Piotrjp</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Lahaina_town_at_night_Maui_(45690017512)-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Lahaina_town_at_night_Maui_(45690017512).jpg">dronepicr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

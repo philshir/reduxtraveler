@@ -15,8 +15,24 @@
     <meta name="description" content="Privately owned public park known for its iconic monkeypod trees, historic Kamehameha V Cottage, and the annual Prince Lot Hula Festival.">
     <title>Moanalua Gardens Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/honolulu/moanalua-gardens.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="moanalua-gardens-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-400.avif 400w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-800.avif 800w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-800.jpg"
+                srcset="https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-400.jpg 400w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-800.jpg 800w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Moanalua_Gardens_Teahouse_-_panoramio-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Moanalua_Gardens_Teahouse_-_panoramio.jpg">Eric Tessmer</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -186,13 +225,15 @@ Kamaʻāina & Military Children (12 & under): Free
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/honolulu/moanalua-gardens/First_Hawaiian_Center_Tower_in_Honolulu,_Hawaii_USA-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:First_Hawaiian_Center_Tower_in_Honolulu,_Hawaii_USA.jpg">XpixuploadCamera location21° 18' 26.81″ N, 157° 51' 44.25″ W View this and other nearby images on: OpenStreetMap 21.307447; -157.862291</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/honolulu/moanalua-gardens/Hitachi's_tree-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hitachi%27s_tree.jpg">Myaataro</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/honolulu/moanalua-gardens/Moanalua_Stream_at_Moanalua_Gardens_-_panoramio-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Moanalua_Stream_at_Moanalua_Gardens_-_panoramio.jpg">Eric Tessmer</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/First_Hawaiian_Center_Tower_in_Honolulu,_Hawaii_USA-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:First_Hawaiian_Center_Tower_in_Honolulu,_Hawaii_USA.jpg">XpixuploadCamera location21° 18' 26.81″ N, 157° 51' 44.25″ W View this and other nearby images on: OpenStreetMap 21.307447; -157.862291</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Hitachi's_tree-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hitachi%27s_tree.jpg">Myaataro</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Moanalua_Stream_at_Moanalua_Gardens_-_panoramio-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Moanalua_Stream_at_Moanalua_Gardens_-_panoramio.jpg">Eric Tessmer</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

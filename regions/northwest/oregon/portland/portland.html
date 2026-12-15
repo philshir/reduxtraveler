@@ -16,7 +16,24 @@
     <title>Portland Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/portland/portland.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/oregon/portland//Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/oregon/portland//Portland_from_Pittock_Mansion_October_2019_panorama_1-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/oregon/portland//Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.avif 400w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-800.avif 800w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-800.jpg"
+                srcset="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg 400w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-800.jpg 800w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -146,7 +179,7 @@
              <div class="best-location-card-flex-itinerary-links">
         <div class='best-location-card-state-loc-itinerary'>
           <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
-            <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/portland/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
+            <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
           </a>
           <div class="best-location-card-state-info">
             <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
@@ -156,7 +189,7 @@
         </div>
         <div class='best-location-card-state-loc-itinerary'>
                           <a href="../../../../itineraries/northwest-itineraries/portland-2-day-itinerary.html">
-              <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/portland//Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
+              <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
             </a>
            <div class="best-location-card-state-info">
               <a href="../../../../itineraries/northwest-itineraries/portland-2-day-itinerary.html">
@@ -168,7 +201,7 @@
 
         <div class='best-location-card-state-loc-itinerary'>
                           <a href="./portland-attractions-table.html">
-              <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/portland//Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
+              <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/Portland_from_Pittock_Mansion_October_2019_panorama_1-400.jpg" alt="Portland" width="400" height="300" >
             </a>
            <div class="best-location-card-state-info">
               <a href="./portland-attractions-table.html">
@@ -187,7 +220,7 @@
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./international-rose-test-garden.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/international-rose-test-garden/Pink_Roses_at_the_International_Rose_Test_Garden_in_Portland,_Oregon-400.jpg" alt="International Rose Test Garden" width="400" height="300" ></a>
+          <a href="./international-rose-test-garden.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Pink_Roses_at_the_International_Rose_Test_Garden_in_Portland,_Oregon-400.jpg" alt="International Rose Test Garden" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./international-rose-test-garden.html">
             <p class="state-card-title">International Rose Test Garden</p>
@@ -197,7 +230,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./portland-japanese-garden.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/portland-japanese-garden/Heavenly_Falls_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08322-400.jpg" alt="Portland Japanese Garden" width="400" height="300" ></a>
+          <a href="./portland-japanese-garden.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Heavenly_Falls_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08322-400.jpg" alt="Portland Japanese Garden" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./portland-japanese-garden.html">
             <p class="state-card-title">Portland Japanese Garden</p>
@@ -207,7 +240,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./powells-city-of-books.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/powells-city-books/Portland_July_2017_43_(Powell's_Books)-400.jpg" alt="Powell's City of Books" width="400" height="300" ></a>
+          <a href="./powells-city-of-books.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-400.jpg" alt="Powell's City of Books" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./powells-city-of-books.html">
             <p class="state-card-title">Powell's City of Books</p>
@@ -217,7 +250,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./pittock-mansion.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/pittock-mansion/Rear_of_Pittock_Mansion-400.jpg" alt="Pittock Mansion" width="400" height="300" ></a>
+          <a href="./pittock-mansion.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Rear_of_Pittock_Mansion-400.jpg" alt="Pittock Mansion" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./pittock-mansion.html">
             <p class="state-card-title">Pittock Mansion</p>
@@ -227,7 +260,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./lan-su-chinese-garden.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/lan-su-chinese-garden/Lan_Su_Chinese_Garden_-_Portland,_Oregon_-_DSC01326-400.jpg" alt="Lan Su Chinese Garden" width="400" height="300" ></a>
+          <a href="./lan-su-chinese-garden.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Lan_Su_Chinese_Garden_-_Portland,_Oregon_-_DSC01326-400.jpg" alt="Lan Su Chinese Garden" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./lan-su-chinese-garden.html">
             <p class="state-card-title">Lan Su Chinese Garden</p>
@@ -237,7 +270,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./tom-mccall-waterfront-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/portland/tom-mccall-waterfront-park/TomMcCallWaterfrontPark-400.jpg" alt="Tom McCall Waterfront Park" width="400" height="300" ></a>
+          <a href="./tom-mccall-waterfront-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/TomMcCallWaterfrontPark-400.jpg" alt="Tom McCall Waterfront Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./tom-mccall-waterfront-park.html">
             <p class="state-card-title">Tom McCall Waterfront Park</p>
@@ -263,7 +296,7 @@
               <a href="./cathedral-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/cathedral-park/St_Johns_Bridge_from_Cathedral_Park_downstream_-_Portland,_Oregon-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/St_Johns_Bridge_from_Cathedral_Park_downstream_-_Portland,_Oregon-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:St_Johns_Bridge_from_Cathedral_Park_downstream_-_Portland,_Oregon.jpg">M.O. Stevens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -285,7 +318,7 @@
               <a href="./grotto.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/grotto-portland/The_Grotto,_Portland,_Oregon_(2014)_-_38-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/The_Grotto,_Portland,_Oregon_2014_-_38-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:The_Grotto,_Portland,_Oregon_(2014)_-_38.JPG">Another Believer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -305,7 +338,7 @@
                 <a href="./international-rose-test-garden.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/international-rose-test-garden/Pink_Roses_at_the_International_Rose_Test_Garden_in_Portland,_Oregon-400.jpg" alt="getty-museum" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pink_Roses_at_the_International_Rose_Test_Garden_in_Portland,_Oregon-400.jpg" alt="getty-museum" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Pink_Roses_at_the_International_Rose_Test_Garden_in_Portland,_Oregon.JPG">Envy fstop</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -325,7 +358,7 @@
               <a href="./lan-su-chinese-garden.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/lan-su-chinese-garden/Lan_Su_Chinese_Garden_-_Portland,_Oregon_-_DSC01326-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/Lan_Su_Chinese_Garden_-_Portland,_Oregon_-_DSC01326-400.jpg" alt="getty-villa" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lan_Su_Chinese_Garden_-_Portland,_Oregon_-_DSC01326.jpg">Daderot</a>, CC0, via Wikimedia Commons; Image Size Adjusted</p>
@@ -346,7 +379,7 @@
               <a href="./mcmenamins-kennedy-school.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/mcmenamins-kennedy-school/Kennedy_School,_restaurant_interior-400.jpg" alt="griffith-observatory" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kennedy_School,_restaurant_interior-400.jpg" alt="griffith-observatory" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kennedy_School,_restaurant_interior.jpg">Shashi Bellamkonda from Potomac, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -367,7 +400,7 @@
                 <a href="./mill-ends-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/mills-end-park/Mill_Ends_Park_2007-400.jpg" alt="grove-farmers-market"
+                src="https://images.reduxtraveler.com/Mill_Ends_Park_2007-400.jpg" alt="grove-farmers-market"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mill_Ends_Park_2007.jpg">atul666 from Portland, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -389,7 +422,7 @@
               <a href="./oregon-historical-society-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/oregon-historical-society-museum/Oregon_Historical_Society_entrance_2019-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Oregon_Historical_Society_entrance_2019-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Oregon_Historical_Society_entrance_2019.jpg">Steve Morgan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -411,7 +444,7 @@
               <a href="./pittock-mansion.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/pittock-mansion/Rear_of_Pittock_Mansion-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Rear_of_Pittock_Mansion-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Rear_of_Pittock_Mansion.jpeg">Chrismiceli</a>, CC0, via Wikimedia Commons; Image Size Adjusted</p>
@@ -433,7 +466,7 @@
               <a href="./portland-aerial-tram.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/portland-aerial-tram/PortlandTramCar3-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/PortlandTramCar3-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:PortlandTramCar3.jpg">User:Cacophony</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -455,7 +488,7 @@
               <a href="./portland-japanese-garden.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/portland-japanese-garden/Heavenly_Falls_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08322-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Heavenly_Falls_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08322-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Heavenly_Falls_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08322.jpg">Daderot</a>, CC0, via Wikimedia Commons; Image Size Adjusted</p>
@@ -477,7 +510,7 @@
               <a href="./powells-city-of-books.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/powells-city-books/Portland_July_2017_43_(Powell's_Books)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Portland_July_2017_43_(Powell%27s_Books).jpg">Michael Barera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -499,7 +532,7 @@
               <a href="./st-johns-bridge.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/st-johns-bridge/St._Johns_Bridge_01-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/St._Johns_Bridge_01-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:St._Johns_Bridge_01.jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -521,7 +554,7 @@
               <a href="./tom-mccall-waterfront-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/portland/tom-mccall-waterfront-park/TomMcCallWaterfrontPark-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/TomMcCallWaterfrontPark-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:TomMcCallWaterfrontPark.jpg">User:Cacophony</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>

@@ -16,7 +16,24 @@
     <title>Columbia River Gorge Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/columbia-river-gorge/columbia-river-gorge.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/multnomah-falls-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/multnomah-falls-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/multnomah-falls-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/multnomah-falls-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/multnomah-falls-hero-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -147,7 +180,7 @@
       <div class="best-location-card-flex-itinerary-links">
         <div class='best-location-card-state-loc-itinerary'>
           <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
-            <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg" alt="Columbia River Gorge" width="400" height="300" >
+            <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg" alt="Columbia River Gorge" width="400" height="300" >
           </a>
           <div class="best-location-card-state-info">
             <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
@@ -157,7 +190,7 @@
         </div>
         <div class='best-location-card-state-loc-itinerary'>
           <a href="../../../../itineraries/northwest-itineraries/columbia-river-gorge-5-day-itinerary.html">
-            <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg" alt="Columbia River Gorge" width="400" height="300" >
+            <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg" alt="Columbia River Gorge" width="400" height="300" >
           </a>
           <div class="best-location-card-state-info">
             <a href="../../../../itineraries/northwest-itineraries/columbia-river-gorge-5-day-itinerary.html">
@@ -174,7 +207,7 @@
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./multnomah-falls.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg" alt="Multnomah Falls" width="400" height="300" ></a>
+          <a href="./multnomah-falls.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg" alt="Multnomah Falls" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./multnomah-falls.html">
             <p class="state-card-title">Multnomah Falls</p>
@@ -184,7 +217,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./vista-house.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/vista-house/Vista_House-400.jpg" alt="Vista House" width="400" height="300" ></a>
+          <a href="./vista-house.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Vista_House-400.jpg" alt="Vista House" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./vista-house.html">
             <p class="state-card-title">Vista House</p>
@@ -194,7 +227,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./historic-columbia-river-highway.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/historic-columbia-river-highway/Vista_House,_Columbia_River_Highway,_Oregon_(23884096162)-400.jpg" alt="Historic Columbia River Highway" width="400" height="300" ></a>
+          <a href="./historic-columbia-river-highway.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Vista_House,_Columbia_River_Highway,_Oregon_(23884096162)-400.jpg" alt="Historic Columbia River Highway" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./historic-columbia-river-highway.html">
             <p class="state-card-title">Historic Columbia River Highway</p>
@@ -204,7 +237,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./latourell-falls.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/latourell-falls/Latourell_Falls_in_Oregon-400.jpg" alt="Latourell Falls" width="400" height="300" ></a>
+          <a href="./latourell-falls.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Latourell_Falls_in_Oregon-400.jpg" alt="Latourell Falls" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./latourell-falls.html">
             <p class="state-card-title">Latourell Falls</p>
@@ -214,7 +247,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./horsetail-falls.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/horsetail-falls/Horsetail_Creek_Bridge_-_HCRH_Oregon-400.jpg" alt="Horsetail Falls" width="400" height="300" ></a>
+          <a href="./horsetail-falls.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Horsetail_Creek_Bridge_-_HCRH_Oregon-400.jpg" alt="Horsetail Falls" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./horsetail-falls.html">
             <p class="state-card-title">Horsetail Falls</p>
@@ -224,7 +257,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./oneonta-gorge.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/oneonta-gorge/Oneonta_Gorge_Lower_Falls_at_Columbia_River_Gorge_in_Oregon_1-400.jpg" alt="Oneonta Gorge" width="400" height="300" ></a>
+          <a href="./oneonta-gorge.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Oneonta_Gorge_Lower_Falls_at_Columbia_River_Gorge_in_Oregon_1-400.jpg" alt="Oneonta Gorge" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./oneonta-gorge.html">
             <p class="state-card-title">Oneonta Gorge</p>
@@ -234,7 +267,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./bridge-of-the-gods.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/bridge-of-the-gods/Bridge_of_the_Gods-400.jpg" alt="Bridge of the Gods" width="400" height="300" ></a>
+          <a href="./bridge-of-the-gods.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Bridge_of_the_Gods-400.jpg" alt="Bridge of the Gods" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./bridge-of-the-gods.html">
             <p class="state-card-title">Bridge of the Gods</p>
@@ -244,7 +277,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./dog-mountain.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/columbia-river-gorge/dog-mountain/Dog_Mountain_at_Columbia_River_Gorge_in_Washington_1-400.jpg" alt="Dog Mountain" width="400" height="300" ></a>
+          <a href="./dog-mountain.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Dog_Mountain_at_Columbia_River_Gorge_in_Washington_1-400.jpg" alt="Dog Mountain" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./dog-mountain.html">
             <p class="state-card-title">Dog Mountain</p>
@@ -265,7 +298,7 @@
               <a href="./ainsworth-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgamazon-spheres/Amazon_Spheres_05-thumbnail-400.jpg" alt="broad"
+                src="https://images.reduxtraveler.com/1256313447_a33d5bb112_o-400.jpg" alt="broad"
               />
             </a>
             <p class="caption">
@@ -288,7 +321,7 @@
               <a href="./beacon-rock-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Beacon_Rock_State_Park_in_August_2021_18-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Beacon_Rock_State_Park_in_August_2021_18.jpg">cascadevideoproductions</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -308,7 +341,7 @@
                 <a href="./bridal-veil-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/bridal-veil-falls/Kayaker_at_Bridal_Veil_Falls_3-400.jpg" alt="getty-museum" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kayaker_at_Bridal_Veil_Falls_3-400.jpg" alt="getty-museum" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kayaker_at_Bridal_Veil_Falls_3.jpg">McD22 from Oregon, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -328,7 +361,7 @@
               <a href="./bridge-of-the-gods.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/bridge-of-the-gods/Bridge_of_the_Gods-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/Bridge_of_the_Gods-400.jpg" alt="getty-villa" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Bridge_of_the_Gods.jpg">Eric Prado</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -348,7 +381,7 @@
               <a href="./chanticleer-point.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/chanticleer-point/Portland_Women's_Forum_State_Scenic_Viewpoint_October_2019-400.jpg" alt="griffith-observatory" width="400" height="300"
+                src="https://images.reduxtraveler.com/Portland_Womens_Forum_State_Scenic_Viewpoint_October_2019-400.jpg" alt="griffith-observatory" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Portland_Women%27s_Forum_State_Scenic_Viewpoint_October_2019.jpg">King of Hearts</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -368,7 +401,7 @@
                 <a href="./columbia-hills-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/columbia-hills-state-park/Horsethief_Butte_at_Columbia_Hills_State_Park_in_Washington_2-400.jpg" alt="grove-farmers-market" width="400" height="300"
+                src="https://images.reduxtraveler.com/Horsethief_Butte_at_Columbia_Hills_State_Park_in_Washington_2-400.jpg" alt="grove-farmers-market" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Horsethief_Butte_at_Columbia_Hills_State_Park_in_Washington_2.jpg">Jeffhollett</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -389,7 +422,7 @@
               <a href="./coopey-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/coopey-falls/Coopey_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Coopey_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Coopey_Falls.jpg">Visitor7</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -410,7 +443,7 @@
               <a href="./crown-point.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/crown-point/Columbia_Gorge,_Crown_Point_(4332507153)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Columbia_Gorge,_Crown_Point_4332507153-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Columbia_Gorge,_Crown_Point_(4332507153).jpg">Šarūnas Burdulis from USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -431,7 +464,7 @@
               <a href="./dalles.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/dalles/The_Dalles_OR_looking_East-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/The_Dalles_OR_looking_East-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:The_Dalles_OR_looking_East.jpg">Glenn Scofield Williams</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -452,7 +485,7 @@
               <a href="./dog-mountain.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/dog-mountain/Dog_Mountain_at_Columbia_River_Gorge_in_Washington_1-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Dog_Mountain_at_Columbia_River_Gorge_in_Washington_1-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Dog_Mountain_at_Columbia_River_Gorge_in_Washington_1.jpg">Jeffhollett</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -474,7 +507,7 @@
               <a href="./eagle-creek.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/eagle-creek/Eagle_Creek_westbound_(37026800611)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Eagle_Creek_westbound_37026800611-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Eagle_Creek_westbound_(37026800611).jpg">Oregon Department of Transportation</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -495,7 +528,7 @@
               <a href="./elowah-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/elowah-falls/Elowah_Falls_2597-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Elowah_Falls_2597-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Elowah_Falls_2597.JPG">Walter Siegmund</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -517,7 +550,7 @@
               <a href="./fairy-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/fairy-falls/Fairy_Falls_(Troutdale)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Fairy_Falls_Troutdale-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Fairy_Falls_(Troutdale).jpg">Alan D. Wilson</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -539,7 +572,7 @@
               <a href="./glenn-otto-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Oregon_(August_20,_2022)_-_138-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -562,7 +595,7 @@
               <a href="./guy-w-talbot-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Latourell_Falls_in_Oregon-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -585,7 +618,7 @@
               <a href="./historic-columbia-river-highway.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/historic-columbia-river-highway/Vista_House,_Columbia_River_Highway,_Oregon_(23884096162)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Vista_House,_Columbia_River_Highway,_Oregon_23884096162-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Vista_House,_Columbia_River_Highway,_Oregon_(23884096162).jpg">Tony Webster from Portland, Oregon</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -606,7 +639,7 @@
               <a href="./hole-in-the-wall-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Warren_Falls_-_DPLA_-_6c2d7b58c3e4458635250685e6809e59-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -629,7 +662,7 @@
               <a href="./horsetail-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/horsetail-falls/Horsetail_Creek_Bridge_-_HCRH_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Horsetail_Creek_Bridge_-_HCRH_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Horsetail_Creek_Bridge_-_HCRH_Oregon.jpg">Ian Poellet</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -651,7 +684,7 @@
               <a href="./john-b-yeon-state-scenic-corridor.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Upper_McCord_Creek_Falls_2580s-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -674,7 +707,7 @@
               <a href="./latourell-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/latourell-falls/Latourell_Falls_in_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Latourell_Falls_in_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Latourell_Falls_in_Oregon.jpg">sightalks</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -696,7 +729,7 @@
               <a href="./metlako-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/metlako-falls/Metlako_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Metlako_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Metlako_Falls.jpg">Steve Berardi</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -718,7 +751,7 @@
               <a href="./multnomah-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/multnomah-falls/multnomah-falls-hero-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             </div>
@@ -739,7 +772,7 @@
               <a href="./oneonta-gorge.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/oneonta-gorge/Oneonta_Gorge_Lower_Falls_at_Columbia_River_Gorge_in_Oregon_1-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Oneonta_Gorge_Lower_Falls_at_Columbia_River_Gorge_in_Oregon_1-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Oneonta_Gorge_Lower_Falls_at_Columbia_River_Gorge_in_Oregon_1.jpg">Jeffhollett</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -761,7 +794,7 @@
               <a href="./punch-bowl-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/punch-bowl-falls/Punch_Bowl_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Punch_Bowl_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Punch_Bowl_Falls.jpg">The original uploader was Onething1985 at English Wikipedia.</a>, Attribution, via Wikimedia Commons; Image Size Adjusted</p>
@@ -783,7 +816,7 @@
               <a href="./rooster-rock-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/rooster-rock-state-park/Rooster_Rock_State_Park,_Oregon,_2019_-_05-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Rooster_Rock_State_Park,_Oregon,_2019_-_05-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Rooster_Rock_State_Park,_Oregon,_2019_-_05.jpg">Another Believer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -804,7 +837,7 @@
               <a href="./starvation-creek-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/starvation-creek-falls/Historic_Columbia_River_Highway_-_Starvation_Creek_-_NARA_-_7719215-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Historic_Columbia_River_Highway_-_Starvation_Creek_-_NARA_-_7719215-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Historic_Columbia_River_Highway_-_Starvation_Creek_-_NARA_-_7719215.jpg">National Archives and Records Administration</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -826,7 +859,7 @@
               <a href="./table-mountain.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/table-mountain/Looking_at_Upper_Table_Rock_from_Lower_Table_Rock_(15550175967)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Looking_at_Upper_Table_Rock_from_Lower_Table_Rock_15550175967-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Looking_at_Upper_Table_Rock_from_Lower_Table_Rock_(15550175967).jpg">Bureau of Land Management Oregon and Washington</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -848,7 +881,7 @@
               <a href="./troutdale.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/troutdale/Downtown_Troutdale_-_vintage_cars-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Downtown_Troutdale_-_vintage_cars-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Downtown_Troutdale_-_vintage_cars.jpg">Jeff Muceus from Gresham, Oregon, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -869,7 +902,7 @@
               <a href="./twister-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/twister-falls/Twister_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Twister_Falls-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Twister_Falls.jpg">Byron Hetrick (&quot;beeron2003&quot;)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -891,7 +924,7 @@
               <a href="./vista-house.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/vista-house/Vista_House-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Vista_House-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Vista_House.jpg">Chris[tmas K] from Portland, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -912,7 +945,7 @@
               <a href="./wahclella-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/wahclella-falls/Wahclellafalls-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Wahclellafalls-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Wahclellafalls.jpg">Kelvin KayKkmd at English Wikipedia</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -933,7 +966,7 @@
               <a href="./wahe-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Wahe_Falls_Moffett_Creek_Columbia_River_Gorge_2026-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -956,7 +989,7 @@
               <a href="./wahkeena-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/wahkeena-falls/Wahkeena_Falls_-_Columbia_River_Gorge_Oregon_(35543386113)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Wahkeena_Falls_-_Columbia_River_Gorge_Oregon_35543386113-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Wahkeena_Falls_-_Columbia_River_Gorge_Oregon_(35543386113).jpg">m01229 from USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -978,7 +1011,7 @@
               <a href="./wyeast-falls.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/columbia-river-gorge/beacon-rock-state-park/Beacon_Rock_State_Park_in_August_2021_18-400.jpgfirst-starbucks/Starbucks_street_musician-thumbnail-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/multnomah-falls-hero-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -1051,14 +1084,15 @@
         
 
             <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/columbia-river-gorge/columbia-river-gorge-hwy-1000.jpg" alt="hollywood-blvd" style="aspect-ratio: auto 4 / 3" />
-                <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/columbia-river-gorge/columbia-river-gorge-mountains-1000.jpg" alt="tcl-chinese-theater" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/columbia-river-gorge/Latourell_Falls,_Oregon_in_March_2012-1000.jpg" alt="rodeo-drive" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    
-        </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/columbia-river-gorge-hwy-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="hollywood-blvd" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/columbia-river-gorge-mountains-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="tcl-chinese-theater" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Latourell_Falls,_Oregon_in_March_2012-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="rodeo-drive" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
     </main>
     <footer>
       <div class="footer-container">

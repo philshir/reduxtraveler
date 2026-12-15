@@ -15,8 +15,24 @@
     <meta name="description" content="Bokstore that claims to be the largest independent new and used bookstore in the world, containing over 68,000 square feet, about 1.6 acres of retail floor space">
     <title>Powell's City of Books Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/portland/powells-city-of-books.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +139,29 @@
         </ol>
       </nav>
     </div>
-    <div id="powells-or-hero" class="hero">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-400.avif 400w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-800.avif 800w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-800.jpg"
+                srcset="https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-400.jpg 400w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-800.jpg 800w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Portland_July_2017_43_Powells_Books-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
       <div class="hero-caption-container">
         <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Portland_July_2017_43_(Powell%27s_Books).jpg">Michael Barera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
       </div>
@@ -214,12 +252,12 @@ Galleries, restaurants and shops surround the store.
               </div>
 
               <div class="article-grid">
-                      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/powells-city-books/Powell's_Books,_Portland_(2014)_-_6-1000.jpg" alt="Crater Lake Wizard Island South View" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Powell's_Books,_Portland_(2014)_-_6-1000.jpg" width="1000" height="750" alt="Crater Lake Wizard Island South View" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/oregon/portland/powells-city-books/Powell's_Books_-_Portland_-_Oregon_-_USA_-_02-750.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 3 / 4" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  </div>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Powell's_Books_-_Portland_-_Oregon_-_USA_-_02-750.jpg" width="750" height="1000" alt="Wall Drug Dinosaur" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

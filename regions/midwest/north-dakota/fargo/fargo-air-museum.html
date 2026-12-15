@@ -15,8 +15,24 @@
     <meta name="description" content="Dual-hangar aviation museum featuring historic aircraft, flight simulators, and educational exhibits spanning from early aviation to modern aerospace.">
     <title>Fargo Air Museum Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/midwest/north-dakota/fargo/fargo-air-museum.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,29 @@
   </ol>
 </nav>
     </div>
-    <div id="iowa-capitol-hero" class="hero">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-400.avif 400w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-800.avif 800w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-800.jpg"
+                srcset="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-400.jpg 400w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-800.jpg 800w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
       <div class="hero-caption-container">
         <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Iowa_-_Iowa_State_Capitol_-_20200703102609.jpg">Danksergeant15</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
       </div>
@@ -209,9 +247,12 @@ Fly-ins are held.
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Iowa_Dome.jpg">Alexander LoGrasso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-</div>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/44th_Missile_Wing_1962-1994_Fargo_Air_Museum-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Fargo_Air_Museum-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+          </div>
         
 </main>
 

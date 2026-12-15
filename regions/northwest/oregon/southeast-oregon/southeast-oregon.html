@@ -16,7 +16,24 @@
     <title>Southeast Oregon Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/southeast-oregon/southeast-oregon.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/oregon/southeast-oregon/Alvord_Desert_floor-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/oregon/southeast-oregon/Alvord_Desert_floor-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/oregon/southeast-oregon/Alvord_Desert_floor-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Alvord_Desert_floor-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Alvord_Desert_floor-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Alvord_Desert_floor-400.avif 400w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-800.avif 800w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Alvord_Desert_floor-800.jpg"
+                srcset="https://images.reduxtraveler.com/Alvord_Desert_floor-400.jpg 400w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-800.jpg 800w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Alvord_Desert_floor-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -155,7 +188,7 @@
               <a href="./alvord-hot-springs.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/alford-hot-springs/Alvord_Hot_Springs-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Alvord_Hot_Springs-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Alvord_Hot_Springs.jpg">Mike Sisk (&quot;msisk6&quot;)</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -176,7 +209,7 @@
               <a href="./borax-lake.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/borax-lake/Borax_lake_panorama-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Borax_lake_panorama-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Borax_lake_panorama.jpg">Amateria1121</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -196,7 +229,7 @@
                 <a href="./catlow-valley.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/catlow-valley/Pronghorn_in_Catlow_Valley,_Oregon-400.jpg" alt="getty-museum" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pronghorn_in_Catlow_Valley,_Oregon-400.jpg" alt="getty-museum" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Pronghorn_in_Catlow_Valley,_Oregon.jpg">Bureau of Land Management</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -216,7 +249,7 @@
               <a href="./diamond-craters.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/diamond-craters/Diamond_Craters_-_1-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/Diamond_Craters_-_1-400.jpg" alt="getty-villa" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Diamond_Craters_-_1.jpg">DKRKaynor</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -236,7 +269,7 @@
               <a href="./hart-mountain-national-antelope-refuge.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/hart-mountain-national-antelope-refuge/Anna_Flook_Homestead_(7071607131)-400.jpg" alt="griffith-observatory" width="400" height="300"
+                src="https://images.reduxtraveler.com/Anna_Flook_Homestead_7071607131-400.jpg" alt="griffith-observatory" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Anna_Flook_Homestead_(7071607131).jpg">U.S. Fish and Wildlife Service Headquarters</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -256,7 +289,7 @@
                 <a href="./jordan-craters.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/jordan-craters/Friend_of_Owyhee_at_Jordan_Craters-400.jpg" alt="grove-farmers-market" width="400" height="300"
+                src="https://images.reduxtraveler.com/Friend_of_Owyhee_at_Jordan_Craters-400.jpg" alt="grove-farmers-market" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Friend_of_Owyhee_at_Jordan_Craters.jpg">Scaston23</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -277,7 +310,7 @@
               <a href="./malheur-national-wildlife-refuge.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Malheur_refuge,_Mule_deer_buck_group_(5447887961)-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption">
@@ -300,7 +333,7 @@
               <a href="./owyhee-river.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/owyhee-river/Owyhee_River_(9092356441)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Owyhee_River_9092356441-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Owyhee_River_(9092356441).jpg">Bureau of Land Management</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -321,7 +354,7 @@
               <a href="./pillars-of-rome.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/pillars-of-rome/PillarsOfRomePano2-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/PillarsOfRomePano2-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:PillarsOfRomePano2.jpg">Cacophony</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -342,7 +375,7 @@
               <a href="./steens-mountain.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/steens-mountains/Steens_Mountain_in_eastern_Oregon_(9683735042)-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Steens_Mountain_in_eastern_Oregon_9683735042-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Steens_Mountain_in_eastern_Oregon_(9683735042).jpg">Bureau of Land Management</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -363,7 +396,7 @@
               <a href="./warner-valley.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/southeast-oregon/warner-valley/Warner_Wetlands_(34631649560)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Warner_Wetlands_34631649560-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(34631649560).jpg">Bureau of Land Management Oregon and Washington from Portland, America</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -410,9 +443,9 @@
         
 
             <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/southeast-oregon/Alvord_Desert_Sep_2005-1000.jpg" alt="tcl-chinese-theater" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-        </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Alvord_Desert_Sep_2005-1000.jpg" width="1000" height="750" alt="tcl-chinese-theater" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
     </main>
     <footer>
       <div class="footer-container">

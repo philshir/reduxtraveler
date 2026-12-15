@@ -15,8 +15,24 @@
     <meta name="description" content="National park encompassing the caldera of Crater Lake, the deepest lake in the United States, the second-deepest in North America, and the surrounding hills and forests.">
     <title>Crater Lake National Park Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/crater-lake-national-park/crater-lake-national-park.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -121,7 +137,30 @@
         </ol>
       </nav>
     </div>
-    <div id="crater-lake-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/crater-lake-hero-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/crater-lake-hero-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/crater-lake-hero-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/crater-lake-hero-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/crater-lake-hero-400.avif 400w,
+                        https://images.reduxtraveler.com/crater-lake-hero-800.avif 800w,
+                        https://images.reduxtraveler.com/crater-lake-hero-1200.avif 1200w,
+                        https://images.reduxtraveler.com/crater-lake-hero-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/crater-lake-hero-800.jpg"
+                srcset="https://images.reduxtraveler.com/crater-lake-hero-400.jpg 400w,
+                        https://images.reduxtraveler.com/crater-lake-hero-800.jpg 800w,
+                        https://images.reduxtraveler.com/crater-lake-hero-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/crater-lake-hero-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"></p>
     </div></div>
     </header>
@@ -263,7 +302,7 @@ Accepts America The Beautiful Pass
                 <a href="./castle-crest-wildflower-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Castle Crest Wildflower Trail" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Castle_Crest_Wildflower_Trail,_Crater_Lake_National_Park_-_DPLA_-_d8bbed3347267b19171199475ce3a7dc-400.jpg" alt="Castle Crest Wildflower Trail" width="400" height="300"
                 />
               </a>
               </div>
@@ -286,7 +325,7 @@ Accepts America The Beautiful Pass
                 <a href="./cleetwood-cove-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Cleetwood Cove Trail" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_02_-_Cleetwood_Cove_Trail-400.jpg" alt="Cleetwood Cove Trail" width="400" height="300"
                 />
               </a>
               </div>
@@ -309,7 +348,7 @@ Accepts America The Beautiful Pass
                 <a href="./discovery-point.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Discovery Point" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_lake_oregon_usa-400.jpg" alt="Discovery Point" width="400" height="300"
                 />
               </a>
               </div>
@@ -332,7 +371,7 @@ Accepts America The Beautiful Pass
                 <a href="./hillman-peak.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Hillman Peak" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Hillman_Peak,_Crater_Lake-400.jpg" alt="Hillman Peak" width="400" height="300"
                 />
               </a>
               </div>
@@ -355,7 +394,7 @@ Accepts America The Beautiful Pass
                 <a href="./mount-scott-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Mount Scott Trail" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_Lake_Mt_Scott_Trail_8-400.jpg" alt="Mount Scott Trail" width="400" height="300"
                 />
               </a>
               </div>
@@ -378,7 +417,7 @@ Accepts America The Beautiful Pass
                 <a href="./phantom-ship-overlook.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Phantom Ship Overlook" width="400" height="300"
+                  src="https://images.reduxtraveler.com/crater-lake-watchman-trail-hero-400.jpg" alt="Phantom Ship Overlook" width="400" height="300"
                 />
               </a>
               </div>
@@ -398,7 +437,7 @@ Accepts America The Beautiful Pass
                 <a href="./rim-drive-crater-lake.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-rim-drive-thumbnail-400.jpg" alt="Rim Drive, Crater Lake National Park" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-400.jpg" alt="Rim Drive, Crater Lake National Park" width="400" height="300"
                 />
               </a>
               </div>
@@ -418,7 +457,7 @@ Accepts America The Beautiful Pass
                 <a href="./sinnott-memorial-overlook.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Sinnott Memorial Overlook" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_Lake,_Crater_Lake_National_Park,_Crater_Lake,_OR_-_53849296128-400.jpg" alt="Sinnott Memorial Overlook" width="400" height="300"
                 />
               </a>
               </div>
@@ -438,7 +477,7 @@ Accepts America The Beautiful Pass
                 <a href="./skell-head-observation-point.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Skell Head Observation Point" width="400" height="300"
+                  src="https://images.reduxtraveler.com/crater-lake-watchman-trail-hero-400.jpg" alt="Skell Head Observation Point" width="400" height="300"
                 />
               </a>
               </div>
@@ -458,7 +497,7 @@ Accepts America The Beautiful Pass
                 <a href="./steel-bay.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Steel Bay" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Crater_Lake_Rim,_Crater_Lake_National_Park,_Crater_Lake,_OR_-_53848152052-400.jpg" alt="Steel Bay" width="400" height="300"
                 />
               </a>
               </div>
@@ -478,7 +517,7 @@ Accepts America The Beautiful Pass
                 <a href="./watchman-trail.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/watchman-trail/crater-lake-watchman-trail-thumbnail-400.jpg" alt="Watchman Trail" width="400" height="300"
+                  src="https://images.reduxtraveler.com/crater-lake-watchman-trail-hero-400.jpg" alt="Watchman Trail" width="400" height="300"
                 />
               </a>
               </div>
@@ -501,7 +540,7 @@ Accepts America The Beautiful Pass
                 <a href="./wizard-island.html">
                 <img
                   class="trail-img"
-                  src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-hero-400.jpg" alt="Wizard Island" width="400" height="300"
+                  src="https://images.reduxtraveler.com/Wizard_Island_from_Rim_Village_Trail_-_53071375498-400.jpg" alt="Wizard Island" width="400" height="300"
                 />
               </a>
               </div>
@@ -523,19 +562,21 @@ Accepts America The Beautiful Pass
       </div>
 
       <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-wizard-island-south-view-1000.jpg" alt="Crater Lake Wizard Island South View" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption></figure>
-
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-observation-deck-1000.jpg" alt="Crater Lake Observation Deck" style="aspect-ratio: auto 4 / 3" />
-            <figcaption class="cap">Observation Deck</figcaption></figure>
-
-        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/Boat_Launch_at_Cleetwood_Cove_with_the_Old_Man_of_the_Lake_to_the_left_(4105429577)-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/crater-lake-wizard-island-south-view-1000.jpg" width="1000" height="750" alt="Crater Lake Wizard Island South View" loading="lazy" decoding="async" />
           <figcaption class="cap"></figcaption></figure>
-          <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/Pinnacles1-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-            <figcaption class="cap"></figcaption></figure>
-            <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/View_inside_crater_of_Wizard_Island_on_Crater_Lake_02-1000.jpg" alt="Wall Drug Entrance" style="aspect-ratio: auto 4 / 3" />
-                <figcaption class="cap"></figcaption></figure>
-                </div>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/crater-lake-observation-deck-1000.jpg" width="1000" height="750" alt="Crater Lake Observation Deck" loading="lazy" decoding="async" />
+          <figcaption class="cap">Observation Deck</figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Boat_Launch_at_Cleetwood_Cove_with_the_Old_Man_of_the_Lake_to_the_left_(4105429577)-1000.jpg" width="1000" height="750" alt="Wall Drug Dinosaur" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Pinnacles1-1000.jpg" width="1000" height="750" alt="Wall Drug Statue" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/View_inside_crater_of_Wizard_Island_on_Crater_Lake_02-1000.jpg" width="1000" height="750" alt="Wall Drug Entrance" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

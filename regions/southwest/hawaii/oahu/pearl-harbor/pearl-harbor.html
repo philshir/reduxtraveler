@@ -16,7 +16,24 @@
     <title>Pearl Harbor Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/pearl-harbor/pearl-harbor.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-arizona-memorial/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-arizona-memorial/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-arizona-memorial/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.avif 400w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-800.avif 800w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-1200.avif 1200w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-800.jpg"
+                srcset="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.jpg 400w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-800.jpg 800w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -152,7 +185,7 @@
               <a href="./pearl-harbor-aviation-museum.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/pearl-harbor/pearl-harbor-aviation-museum/Pearl_Harbor_Aviation_Museum,_Museum,_Pearl_Harbor,_Honolulu,_Oahu,_Hawaii,_USA_04-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pearl_Harbor_Aviation_Museum,_Museum,_Pearl_Harbor,_Honolulu,_Oahu,_Hawaii,_USA_04-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Pearl_Harbor_Aviation_Museum,_Museum,_Pearl_Harbor,_Honolulu,_Oahu,_Hawaii,_USA_04.jpg">runarut</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -173,7 +206,7 @@
               <a href="./pearl-harbor-national-memorial.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/pearl-harbor/pearl-harbor-national-memorial/Pearl_Harbor_Visitors_Center-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pearl_Harbor_Visitors_Center-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Pearl_Harbor_Visitors_Center.JPG">Cristo Vlahos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -194,7 +227,7 @@
               <a href="./uss-arizona-memorial.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-arizona-memorial/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:US_Navy_091207-N-7498L-563_The_Ensign_above_the_USS_Arizona_Memorial_flies_half-mast_during_a_National_Park_Service_and_U.S._Navy_ceremony_commemorating_the_68th_anniversary_of_the_Dec._7,_1941_surprise_attack_on_Pearl_Harbor.jpg">U.S. Navy photo by Mass Communication Specialist 2nd Class Mark Logico</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -215,7 +248,7 @@
               <a href="./uss-bowfin.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-bowfin/USS_Bowfin_(SS_287)_(2640071250)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/USS_Bowfin_SS_287_2640071250-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:USS_Bowfin_(SS_287)_(2640071250).jpg">jimmyweee</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -236,7 +269,7 @@
               <a href="./uss-missouri.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/pearl-harbor/uss-missouri/USS_Missouri_(BB-63)_Desert_Storm-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/USS_Missouri_BB-63_Desert_Storm-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:USS_Missouri_(BB-63)_Desert_Storm.jpg">Camera Operator: JO1 JOE GAWLOWICZ</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>

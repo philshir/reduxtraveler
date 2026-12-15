@@ -15,8 +15,24 @@
     <meta name="description" content="Historic town blending cultural landmarks, local eateries, art galleries, and lush valley landscapes into a vibrant community experience.">
     <title>Wailuku Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/central-maui/wailuku.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="wailuku-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/WailukuTownShot-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/WailukuTownShot-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/WailukuTownShot-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/WailukuTownShot-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/WailukuTownShot-400.avif 400w,
+                        https://images.reduxtraveler.com/WailukuTownShot-800.avif 800w,
+                        https://images.reduxtraveler.com/WailukuTownShot-1200.avif 1200w,
+                        https://images.reduxtraveler.com/WailukuTownShot-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/WailukuTownShot-800.jpg"
+                srcset="https://images.reduxtraveler.com/WailukuTownShot-400.jpg 400w,
+                        https://images.reduxtraveler.com/WailukuTownShot-800.jpg 800w,
+                        https://images.reduxtraveler.com/WailukuTownShot-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/WailukuTownShot-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:WailukuTownShot.JPG">293.xx.xxx.xx</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -205,13 +244,15 @@ State parks and museums may charge entry or parking fees
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/maui/wailuku/Maui-Wailuku-Library-front-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Maui-Wailuku-Library-front.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/maui/wailuku/Wailuku_Hongwanji_Mission,_Wailuku,_Maui,_Hawaii_-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Wailuku_Hongwanji_Mission,_Wailuku,_Maui,_Hawaii_.jpg">Wmpearl</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img portrait" src="../../../../../resources/images/hawaii/maui/wailuku/Wailuku_Jodo_Mission,_Wailuku,_Maui,_Hawaii-750.jpg" style="aspect-ratio: auto 3 / 4" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Wailuku_Jodo_Mission,_Wailuku,_Maui,_Hawaii.JPG">Wmpearl</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Maui-Wailuku-Library-front-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Maui-Wailuku-Library-front.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Wailuku_Hongwanji_Mission,_Wailuku,_Maui,_Hawaii_-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Wailuku_Hongwanji_Mission,_Wailuku,_Maui,_Hawaii_.jpg">Wmpearl</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Wailuku_Jodo_Mission,_Wailuku,_Maui,_Hawaii-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Wailuku_Jodo_Mission,_Wailuku,_Maui,_Hawaii.JPG">Wmpearl</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

@@ -15,8 +15,24 @@
     <meta name="description" content="Park encompassing 9 miles of coastline between Cannon Beach and Seaside and includes Tillamook Head and part of Lewis and Clark National Historical Park">
     <title>Ecola State Park Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/oregon-coast/ecola-state-park.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +139,30 @@
         </ol>
       </nav>
     </div>
-    <div id="ecola-state-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-400.avif 400w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-800.avif 800w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-800.jpg"
+                srcset="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-400.jpg 400w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-800.jpg 800w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_(media601).jpg">Mac H (media601)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -277,19 +316,21 @@ A short walk leads from the picnic area to the beach. It is popular for surfing 
               </div>
 
               <div class="article-grid">
-                        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Ecola_State_Park_(233284519)-1000.jpg" alt="Crater Lake Observation Deck" style="aspect-ratio: auto 4 / 3" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Ecola_State_Park_(233284519)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Crater Lake Observation Deck" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Ecola_State_Park_2017_2-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Ecola_State_Park_2017_3-750.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 3 / 4" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Ecola_State_Park_2017_2-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Wall Drug Dinosaur" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Ecola_State_Park_Haystack_Rock-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Ocean_View_From_Ecola_State_Park_-_panoramio-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                        </div>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Ecola_State_Park_2017_3-750.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="Wall Drug Statue" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Ecola_State_Park_Haystack_Rock-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Wall Drug Dinosaur" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Ocean_View_From_Ecola_State_Park_-_panoramio-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Wall Drug Statue" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

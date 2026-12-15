@@ -16,7 +16,24 @@
     <title>Kona Coast Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/hawaii-big-island/kona-coast/kona-coast.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513)3-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_504507_23299175513-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513)3-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.avif 400w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-800.avif 800w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-800.jpg"
+                srcset="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.jpg 400w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-800.jpg 800w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -157,7 +190,7 @@ Coastal region offering sunny weather, historic landmarks, marine sanctuaries, a
               <a href="./amy-b-h-greenwell-ethnobotanical-garden.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/amy-b-h-greenwell-ethnobotanical-garden/Hawaii_Big_Island_Kona_Hilo_452_(7025337009)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hawaii_Big_Island_Kona_Hilo_452_7025337009-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hawaii_Big_Island_Kona_Hilo_452_(7025337009).jpg">Wasif Malik</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -180,7 +213,7 @@ Coastal region offering sunny weather, historic landmarks, marine sanctuaries, a
               <a href="./hulihee-palace.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/hulihee-palace/Backside_of_the_Hulihee_Palace-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Backside_of_the_Hulihee_Palace-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Backside_of_the_Hulihee_Palace.JPG">Calbear22 at English Wikipedia</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -202,7 +235,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./kahaluu-bay.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/kahaluu-bay/Kahaluu_Bay-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kahaluu_Bay-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kahaluu_Bay.jpg">W Nowicki</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -224,7 +257,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./kailua-kona.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/kailua-kona/Kailua-Kona_Wikivoyage_banner-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kailua-Kona_Wikivoyage_banner-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kailua-Kona_Wikivoyage_banner.jpg">Skarz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -247,7 +280,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./kealakekua-bay.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513)3-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513).jpg">Robert Linsdell from St. Andrews, Canada</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -269,7 +302,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./keauhou.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/keauhou-bay/Keauhou_Bay,_Hawaii_(2404992224)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Keauhou_Bay,_Hawaii_2404992224-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Keauhou_Bay,_Hawaii_(2404992224).jpg">brewbooks from near Seattle, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -291,7 +324,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./kona-coffee-living-history-farm.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/kona-coffee-living-history-farm/Historic_coffee_mill,_Kona_Coffee_Living_History_Farm-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Historic_coffee_mill,_Kona_Coffee_Living_History_Farm-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Historic_coffee_mill,_Kona_Coffee_Living_History_Farm.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -313,7 +346,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./kona.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/amy-b-h-greenwell-ethnobotanical-garden/Hawaii_Big_Island_Kona_Hilo_452_(7025337009)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">
@@ -337,7 +370,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./mokuaikaua-church.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/mokuaikaua-church/Mokuaikaua_Church_Kona-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mokuaikaua_Church_Kona-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mokuaikaua_Church_Kona.jpg">W Nowicki</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -359,7 +392,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./puuhonua-o-honaunau-national-historical-park.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/puuhonua-o-honaunau-national-historical-park/Pu'uhonua_o_Honaunau_National_Historical_Park-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Puuhonua_o_Honaunau_National_Historical_Park-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Pu%27uhonua_o_Honaunau_National_Historical_Park.JPG">RonPaul86</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -381,7 +414,7 @@ Historic museum featuring royal Hawaiian artifacts, koa wood furnishings, and cu
               <a href="./st-benedicts-catholic-church.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/hawaii-big-island/kona/st-benedicts-catholic-church/St._Benedict's_Catholic_Church_(Hawaii)_86-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:St._Benedict%27s_Catholic_Church_(Hawaii)_86.jpg">Gillfoto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>

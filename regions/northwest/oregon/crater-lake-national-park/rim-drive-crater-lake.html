@@ -15,8 +15,24 @@
     <meta name="description" content="Historic rim drive includes 33-miles (53-km) of lake views, panoramic vistas, forests and meadows">
     <title>Rim Drive Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/crater-lake-national-park/rim-drive-crater-lake.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +138,30 @@
         </ol>
       </nav>
     </div>
-    <div id="crater-rim-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-400.avif 400w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-800.avif 800w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-800.jpg"
+                srcset="https://images.reduxtraveler.com/Crater_Lake_October_2019_017-400.jpg 400w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-800.jpg 800w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Crater_Lake_October_2019_017-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"></p>
     </div></div>
     </header>
@@ -191,20 +230,15 @@ On Ride the Rim days in September, sections of East Rim Drive are closed to cars
       </div>
 
       <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-blue-water-1000.jpg" alt="Crater Lake Blue Water" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption></figure>
-
-        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-cliff-1000.jpg" alt="Crater Lake Cliff" style="aspect-ratio: auto 4 / 3" />
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Crater_Lake_Rim_Drive,_OR_8-13_(31999627774)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
           <figcaption class="cap"></figcaption></figure>
-      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-cliff-overlook-1000.jpg" alt="Crater Lake Cliff Overlook" style="aspect-ratio: auto 4 / 3" />
-        <p class="cap"></p></figure>
-        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-snoy-cliffs-1000.jpg" alt="Crater Lake Snowy Cliffs" style="aspect-ratio: auto 4 / 3" />
-            <p class="cap"></p></figure>
-            <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-tall-cliff-1000.jpg" alt="Crater Lake Tall Cliff" style="aspect-ratio: auto 4 / 3" />
-                <p class="cap"></p></figure>
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/crater-lake-national-park/crater-lake-wizard-island-center-1000.jpg" alt="Crater Lake Wizard Island Center" style="aspect-ratio: auto 4 / 3" />
-                  <p class="cap"></p></figure>
-           </div>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Rim_Drive_(west)_9023-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Rim_Drive_from_Watchman_-_Crater_Lake_NP_Oregon-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

@@ -16,7 +16,24 @@
     <title>North Shore Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/north-shore/north-shore.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/oahu/north-shore/waimea-bay/WaimeaBay-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/oahu/north-shore/waimea-bay/WaimeaBay-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/oahu/north-shore/waimea-bay/WaimeaBay-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/WaimeaBay-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/WaimeaBay-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/WaimeaBay-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/WaimeaBay-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/WaimeaBay-400.avif 400w,
+                        https://images.reduxtraveler.com/WaimeaBay-800.avif 800w,
+                        https://images.reduxtraveler.com/WaimeaBay-1200.avif 1200w,
+                        https://images.reduxtraveler.com/WaimeaBay-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/WaimeaBay-800.jpg"
+                srcset="https://images.reduxtraveler.com/WaimeaBay-400.jpg 400w,
+                        https://images.reduxtraveler.com/WaimeaBay-800.jpg 800w,
+                        https://images.reduxtraveler.com/WaimeaBay-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/WaimeaBay-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -152,7 +185,7 @@
               <a href="./banzai-pipeline.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/banzai-pipeline/Escaping_the_jaws_of_a_Banzai_Pipeline_wave_(cropped)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Escaping_the_jaws_of_a_Banzai_Pipeline_wave_cropped-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Escaping_the_jaws_of_a_Banzai_Pipeline_wave_(cropped).jpg">Fosterand sons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -173,7 +206,7 @@
               <a href="./haleiwa.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/haleiwa/20100814_haleiwa_3923_(4894701774)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/20100814_haleiwa_3923_4894701774-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:20100814_haleiwa_3923_(4894701774).jpg">Christopher Michel</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -194,7 +227,7 @@
               <a href="./kaena-point.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/kaena-point/On_the_trail_@_Yokohama_Bay_to_Kaena_Point,_Oahu,_Hawaii_-_panoramio-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/On_the_trail_@_Yokohama_Bay_to_Kaena_Point,_Oahu,_Hawaii_-_panoramio-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:On_the_trail_@_Yokohama_Bay_to_Kaena_Point,_Oahu,_Hawaii_-_panoramio.jpg">Aaron Zhu</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -215,7 +248,7 @@
               <a href="./kukaniloko-birth-site.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/kukaniloko-birth-site/Oahu-Kukaniloko-entrance&KolekolePass-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Oahu-Kukaniloko-entrance&KolekolePass-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Oahu-Kukaniloko-entrance%26KolekolePass.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -236,7 +269,7 @@
               <a href="./pupukea.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/pupukea/Pūpūkea,_Hawaii_(8518603073)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pūpūkea,_Hawaii_8518603073-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:P%C5%ABp%C5%ABkea,_Hawaii_(8518603073).jpg">jai Mansson from Chicago, United States in America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -257,7 +290,7 @@
               <a href="./puu-o-mahuka-heiau-state-monument.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/puu-o-mahuka-heiau-state-monument/Oahu-PuuoMahukaHeiau-topviewnorth-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Oahu-PuuoMahukaHeiau-topviewnorth-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Oahu-PuuoMahukaHeiau-topviewnorth.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -278,7 +311,7 @@
               <a href="./sunset-beach.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/sunset-beach/Pūpūkea_Sunset_Beach_Oahu_Hawaii_Photo_D_Ramey_Logan-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Pūpūkea_Sunset_Beach_Oahu_Hawaii_Photo_D_Ramey_Logan-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:P%C5%ABp%C5%ABkea_Sunset_Beach_Oahu_Hawaii_Photo_D_Ramey_Logan.jpg">Photograph by D Ramey Logan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -299,7 +332,7 @@
               <a href="./turtle-bay.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/turtle-bay/Turtle_bay_resort (1)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Turtle_bay_resort_1-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">; Image Size Adjusted</p>
@@ -320,7 +353,7 @@
               <a href="./waimea-bay.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/waimea-bay/WaimeaBay-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/WaimeaBay-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:WaimeaBay.jpg">Travisthurston</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -341,7 +374,7 @@
               <a href="./waimea-valley.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/oahu/north-shore/waimea-valley/2021-10-06_13_48_35_Close_view_of_Waihi_Falls_from_the_end_of_the_trail_in_Waimea_Valley_on_Oahu,_Hawaii-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/2021-10-06_13_48_35_Close_view_of_Waihi_Falls_from_the_end_of_the_trail_in_Waimea_Valley_on_Oahu,_Hawaii-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:2021-10-06_13_48_35_Close_view_of_Waihi_Falls_from_the_end_of_the_trail_in_Waimea_Valley_on_Oahu,_Hawaii.jpg">Famartin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>

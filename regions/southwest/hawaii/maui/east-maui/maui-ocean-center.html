@@ -15,8 +15,24 @@
     <meta name="description" content="Aquarium and marine park showcasing Hawaii’s native ocean life through immersive exhibits, a walk-through tunnel, and a 3D humpback whale experience.">
     <title>Maui Ocean Center Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/east-maui/maui-ocean-center.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="maui-ocean-center-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Maui_Ocean_Center-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Maui_Ocean_Center-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Maui_Ocean_Center-400.avif 400w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-800.avif 800w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Maui_Ocean_Center-800.jpg"
+                srcset="https://images.reduxtraveler.com/Maui_Ocean_Center-400.jpg 400w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-800.jpg 800w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Maui_Ocean_Center-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui_Ocean_Center.jpg">Michelle from Antelope, California</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -189,13 +228,15 @@ All year; least crowded in January, May, and September
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/maui/maui-ocean-center/Carcharhinus_plumbeus_maui_ocean_center-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Carcharhinus_plumbeus_maui_ocean_center.jpg">Joe Boyd</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/maui/maui-ocean-center/Hawaiian_squirrelfish_or_Striped_Squirrelfish._(11111278554)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hawaiian_squirrelfish_or_Striped_Squirrelfish._(11111278554).jpg">Bernard Spragg. NZ from Christchurch, New Zealand</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/maui/maui-ocean-center/Maui_stingray3-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Maui_stingray3.jpg">Rachel Haller</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Carcharhinus_plumbeus_maui_ocean_center-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Carcharhinus_plumbeus_maui_ocean_center.jpg">Joe Boyd</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Hawaiian_squirrelfish_or_Striped_Squirrelfish._(11111278554)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hawaiian_squirrelfish_or_Striped_Squirrelfish._(11111278554).jpg">Bernard Spragg. NZ from Christchurch, New Zealand</a>, CC0, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Maui_stingray3-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Maui_stingray3.jpg">Rachel Haller</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

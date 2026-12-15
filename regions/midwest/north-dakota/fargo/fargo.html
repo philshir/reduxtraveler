@@ -15,8 +15,24 @@
     <meta name="description" content="Regional center known for its vibrant downtown, cultural attractions, higher education institutions, growing business community, and year-round recreational opportunities.">
     <title>Fargo Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/midwest/north-dakota/fargo/fargo.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -121,7 +137,29 @@
   </ol>
 </nav>
     </div>
-    <div id="fargo-hero" class="hero">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-400.avif 400w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-800.avif 800w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-800.jpg"
+                srcset="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-400.jpg 400w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-800.jpg 800w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
       <div class="hero-caption-container">
         <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Fargo_North_Dakota_Broadway.jpg">Tim Kiser (w:User:Malepheasant)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons; Image Size Adjusted</p>
       </div>
@@ -206,7 +244,7 @@ Regional center known for its vibrant downtown, cultural attractions, higher edu
             <a href='./bonanzaville-usa.html'>
             <img
               class="trail-img"
-              src="../../../../resources/images/"
+              src="https://images.reduxtraveler.com/Bonanzaville_USA-400.jpg"
 alt="bonanzaville-usa"                />
           </a>
           </div>
@@ -228,7 +266,7 @@ alt="bonanzaville-usa"                />
               <a href="./fargo-air-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/"
+                src="https://images.reduxtraveler.com/Fargo_Air_Museum,_exterior_in_June_2024-400.jpg"
 alt="fargo-air-museum"                  /></a>
             </div>
             <div class="trail-description">
@@ -248,7 +286,7 @@ alt="fargo-air-museum"                  /></a>
               <a href="./plains-art-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/"
+                src="https://images.reduxtraveler.com/Plains_Art_Museum,_Fargo,_North_Dakota-400.jpg"
 alt="plains-art-museum"                  /></a>
             </div>
             <div class="trail-description">
@@ -268,7 +306,7 @@ alt="plains-art-museum"                  /></a>
               <a href="./roger-maris-museum.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/"
+                src="https://images.reduxtraveler.com/2010.05.22_marismuseum-400.jpg"
 alt="roger-maris-museum"                  /></a>
             </div>
             <div class="trail-description">
@@ -288,7 +326,7 @@ alt="roger-maris-museum"                  /></a>
               <a href="./statue-of-liberty-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/"
+                src="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-400.jpg"
 alt="statue-of-liberty-park"                  /></a>
             </div>
             <div class="trail-description">
@@ -308,7 +346,7 @@ alt="statue-of-liberty-park"                  /></a>
               <a href="./wood-chipper-from-fargo.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/"
+                src="https://images.reduxtraveler.com/Fargo_North_Dakota_Broadway-400.jpg"
 alt="wood-chipper-from-fargo"                  /></a>
             </div>
             <div class="trail-description">
@@ -326,14 +364,17 @@ alt="wood-chipper-from-fargo"                  /></a>
       </div>
 
       <div class="article-grid">
-        <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/north-dakota/fargo-nd/Cathedral_of_St._Mary_-_Fargo,_North_Dakota_02-750.jpg" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Cathedral_of_St._Mary_-_Fargo,_North_Dakota_02.jpg">Farragutful</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-            
-        <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/north-dakota/fargo-nd/Fargo_Theatre_-_Fargo-750.jpg" />
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Cathedral_of_St._Mary_-_Fargo,_North_Dakota_02-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Cathedral_of_St._Mary_-_Fargo,_North_Dakota_02.jpg">Farragutful</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Fargo_Theatre_-_Fargo-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Fargo_Theatre_-_Fargo.jpg">AJ LEON</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
 
-          <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/north-dakota/fargo-nd/First_Lutheran_Church_-_Fargo,_North_Dakota-750.jpg" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:First_Lutheran_Church_-_Fargo,_North_Dakota.jpg">Farragutful</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Fargo_Wood_Chipper_(5687225368)-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/First_Lutheran_Church_-_Fargo,_North_Dakota-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:First_Lutheran_Church_-_Fargo,_North_Dakota.jpg">Farragutful</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
           </div>
       <!-- main -->
     </main>

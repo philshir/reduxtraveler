@@ -14,9 +14,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Replica of a centuries-old Japanese temple featuring serene gardens, koi ponds, and a large meditation bell.">
     <title>Byodo-In Temple Travel Guide | Redux Traveler</title>
-    <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/windward-side/byodo-In-temple.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/windward-side/byodo-in-temple.html">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="byodo-in-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-400.avif 400w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-800.avif 800w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-800.jpg"
+                srcset="https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-400.jpg 400w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-800.jpg 800w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Byodo-In_Temple_in_Hawaii-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Byodo-In_Temple_in_Hawaii.jpg">Puneet Abbott</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -194,13 +233,15 @@ Kamaʻāina rates available with valid Hawaii ID
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/byodo-in/Byodo-In_Temple_(3)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Byodo-In_Temple_(3).JPG">Suitmonster</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/byodo-in/Peace_Bell_Housing-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Peace_Bell_Housing.jpg">Thoradin</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/byodo-in/Valley-Of-The-Temples-Mausoleum-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Valley-Of-The-Temples-Mausoleum.JPG">Thaimoss at English Wikipedia</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Byodo-In_Temple_(3)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Byodo-In_Temple_(3).JPG">Suitmonster</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Peace_Bell_Housing-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Peace_Bell_Housing.jpg">Thoradin</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Valley-Of-The-Temples-Mausoleum-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Valley-Of-The-Temples-Mausoleum.JPG">Thaimoss at English Wikipedia</a>, Public domain, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

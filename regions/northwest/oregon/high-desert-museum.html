@@ -15,8 +15,24 @@
     <meta name="description" content="Regional museum dedicated to the natural and cultural history of the High Desert through wildlife exhibits, Native American history, art collections, and immersive educational experiences.">
     <title>High Desert Museum Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/high-desert-museum.html">
-    <link href="../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -121,7 +137,30 @@
         </ol>
       </nav>
     </div>
-    <div id="mount-hood-railroad-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-400.avif 400w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-800.avif 800w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-1200.avif 1200w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-800.jpg"
+                srcset="https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-400.jpg 400w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-800.jpg 800w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/High_Desert_Museum,_Bend_-_DPLA_-_170cb4c64c086ae4bdf5d3788bf418cc-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:MtHoodRailroad_Spring.jpg">Peter Marbach</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -205,14 +244,18 @@ Indoor galleries cover the geology, ecology and human history of the West, along
 </div>
 
       <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/mount-hood-railroad/Hood_river_along_tracks-1000.jpg" alt="Crater Lake Wizard Island South View" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/High_Desert_Museum,_Oregon_(2013)_-_02-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
 
-        <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/mount-hood-railroad/Mount_Hood_Railroad_Depot_-_Hood_River,_Oregon-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-          <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/mount-hood-railroad/Mount_Hood_Railway_Cars_(10488325824)-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-            </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/High_Desert_Museum,_Oregon_(2013)_-_14-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/High_Desert_Museum,_Oregon_(2013)_-_43-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/High_Desert_Museum_Bend-6-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

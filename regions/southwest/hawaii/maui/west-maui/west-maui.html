@@ -16,7 +16,24 @@
     <title>West Maui Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/west-maui/west-maui.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/kaanapali/../../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.avif 400w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-800.avif 800w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-800.jpg"
+                srcset="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg 400w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-800.jpg 800w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -153,7 +186,7 @@ Coastal region featuring luxury resorts, historic towns, scenic beaches, and dra
               <a href="./kaanapali/kaanapali.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kaanapali_Strand_Maui,_Hawaii_(30800247247).jpg">dronepicr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -174,7 +207,7 @@ Coastal region featuring luxury resorts, historic towns, scenic beaches, and dra
               <a href="./kapalua/kapalua.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/kapalua/EKapalua,Kapalua001-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/EKapalua,Kapalua001-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:EKapalua,Kapalua001.jpg">808caver</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -195,7 +228,7 @@ Luxury resort area nestled in a coastal nature preserve, offering white sand bea
               <a href="./lahaina/lahaina.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/lahaina/Lahaina_(15622525458)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Lahaina_15622525458-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lahaina_(15622525458).jpg">Tony Webster from Portland, Oregon, United States</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -217,7 +250,7 @@ Luxury resort area nestled in a coastal nature preserve, offering white sand bea
               <a href="./molokini-crater.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/molokini-crater/Snorkeling_in_Molokini_(Unsplash)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Snorkeling_in_Molokini_Unsplash-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Snorkeling_in_Molokini_(Unsplash).jpg">Farid Askerov whereisfarid</a>, CC0, via Wikimedia Commons; Image Size Adjusted</p>
@@ -239,7 +272,7 @@ Luxury resort area nestled in a coastal nature preserve, offering white sand bea
               <a href="./papalaua-state-wayside-park.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/papalaua-state-wayside-park/Crawling_Tree_(49392301042)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Crawling_Tree_49392301042-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Crawling_Tree_(49392301042).jpg">Kirt Edblom from Kihei, Hi, United States</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -261,7 +294,7 @@ Luxury resort area nestled in a coastal nature preserve, offering white sand bea
               <a href="./west-coast-maui/west-coast-maui.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/nakalele-point/BigBeachMaui-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/BigBeachMaui-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:BigBeachMaui.jpg">Travisthurston</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>

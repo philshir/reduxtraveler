@@ -16,7 +16,24 @@
     <title>Hawaii (Big Island) Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/hawaii-big-island/hawaii-big-island.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.avif 400w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.avif 800w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.jpg"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg 400w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.jpg 800w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -149,7 +182,7 @@
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./east-hawaii/hawaii-volcanoes-national-park/hawaii-volcanoes-national-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/chain-of-craters-road/Chain_of_Craters_Road-400.jpg" alt="Hawaii Volcanoes National Park" width="400" height="300" ></a>
+          <a href="./east-hawaii/hawaii-volcanoes-national-park/hawaii-volcanoes-national-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg" alt="Hawaii Volcanoes National Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-hawaii/hawaii-volcanoes-national-park/hawaii-volcanoes-national-park.html">
             <p class="state-card-title">Hawaii Volcanoes National Park</p>
@@ -159,7 +192,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-hawaii/mauna-kea.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/mauna-kea/Mauna_Kea_from_Mauna_Loa_Observatory,_Hawaii_-_20100913_(cropped)-400.jpg" alt="Mauna Kea" width="400" height="300" ></a>
+          <a href="./east-hawaii/mauna-kea.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Mauna_Kea_from_Mauna_Loa_Observatory,_Hawaii_-_20100913_cropped-400.jpg" alt="Mauna Kea" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-hawaii/mauna-kea.html">
             <p class="state-card-title">Mauna Kea</p>
@@ -169,7 +202,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./akaka-falls-state-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/akaka-falls-state-park/'Akaka_Falls,_which_drops_442_feet_straight_down._(28791810835)-400.jpg" alt="Akaka Falls State Park" width="400" height="300" ></a>
+          <a href="./akaka-falls-state-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Akaka_Falls,_which_drops_442_feet_straight_down._28791810835-400.jpg" alt="Akaka Falls State Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./akaka-falls-state-park.html">
             <p class="state-card-title">Akaka Falls State Park</p>
@@ -179,7 +212,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-hawaii/waipio-valley.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/waipio-valley/Waipio_Valley_at_sunset-400.jpg" alt="Waipio Valley" width="400" height="300" ></a>
+          <a href="./east-hawaii/waipio-valley.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Waipio_Valley_at_sunset-400.jpg" alt="Waipio Valley" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-hawaii/waipio-valley.html">
             <p class="state-card-title">Waipio Valley</p>
@@ -189,7 +222,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-hawaii/punalu-u-black-sand-beach.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/punaluu-black-sand-beach/2021-10-09_16_39_55_View_northeast_along_Punaluʻu_Black_Sand_Beach_in_Punaluʻu,_Hawaii_County,_Hawaii-400.jpg" alt="Punalu'u Black Sand Beach" width="400" height="300" ></a>
+          <a href="./east-hawaii/punalu-u-black-sand-beach.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/2021-10-09_16_39_55_View_northeast_along_Punaluʻu_Black_Sand_Beach_in_Punaluʻu,_Hawaii_County,_Hawaii-400.jpg" alt="Punalu'u Black Sand Beach" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-hawaii/punalu-u-black-sand-beach.html">
             <p class="state-card-title">Punalu'u Black Sand Beach</p>
@@ -199,7 +232,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./kona-coast/puuhonua-o-honaunau-national-historical-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/kona/puuhonua-o-honaunau-national-historical-park/Pu'uhonua_o_Honaunau_National_Historical_Park-400.jpg" alt="Puuhonua o Honaunau National Historical Park" width="400" height="300" ></a>
+          <a href="./kona-coast/puuhonua-o-honaunau-national-historical-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Puuhonua_o_Honaunau_National_Historical_Park-400.jpg" alt="Puuhonua o Honaunau National Historical Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./kona-coast/puuhonua-o-honaunau-national-historical-park.html">
             <p class="state-card-title">Puuhonua o Honaunau National Historical Park</p>
@@ -209,7 +242,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./kona-coast/kealakekua-bay.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513)3-400.jpg" alt="Kealakekua Bay" width="400" height="300" ></a>
+          <a href="./kona-coast/kealakekua-bay.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.jpg" alt="Kealakekua Bay" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./kona-coast/kealakekua-bay.html">
             <p class="state-card-title">Kealakekua Bay</p>
@@ -219,7 +252,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./kona-coast/kailua-kona.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/hawaii-big-island/kona/kailua-kona/Kailua-Kona_Wikivoyage_banner-400.jpg" alt="Kailua-Kona" width="400" height="300" ></a>
+          <a href="./kona-coast/kailua-kona.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Kailua-Kona_Wikivoyage_banner-400.jpg" alt="Kailua-Kona" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./kona-coast/kailua-kona.html">
             <p class="state-card-title">Kailua-Kona</p>
@@ -239,7 +272,7 @@
               <a href="./akaka-falls-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/hawaii-big-island/akaka-falls-state-park/'Akaka_Falls,_which_drops_442_feet_straight_down._(28791810835)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Akaka_Falls,_which_drops_442_feet_straight_down._28791810835-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:%27Akaka_Falls,_which_drops_442_feet_straight_down._(28791810835).jpg">Ken and Nyetta</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -261,7 +294,7 @@
               <a href="./east-hawaii.html/east-hawaii-island.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/hawaii-big-island/mauna-kea/Mauna_Kea_from_Mauna_Loa_Observatory,_Hawaii_-_20100913_(cropped)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mauna_Kea_from_Mauna_Loa_Observatory,_Hawaii_-_20100913_(cropped)-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mauna_Loa_(5826069415).jpg">niksnut</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -282,7 +315,7 @@
               <a href="./kohala/kohala.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/hawaii-big-island/kohala/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kohala_coast_at_the_Big_Island_of_Hawaii_from_the_air_levels.jpg">George. Edit by User:Muhammad Mahdi Karim</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -303,7 +336,7 @@
               <a href="./kona-coast/kona-coast.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/hawaii-big-island/kona/kealakekua/Kealakekua_Bay,_Captain_Cook_(504507)_(23299175513)3-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kealakekua_Bay,_Captain_Cook_504507_23299175513-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">

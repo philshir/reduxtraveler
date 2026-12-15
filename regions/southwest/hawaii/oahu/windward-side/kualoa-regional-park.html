@@ -15,8 +15,24 @@
     <meta name="description" content="Tranquil beachfront park with panoramic views of Mokoliʻi Island, open lawns, and calm waters ideal for kayaking, picnicking, and camping.">
     <title>Kualoa Regional Park Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/oahu/windward-side/kualoa-regional-park.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -129,10 +145,26 @@
        <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-400.avif 400w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-800.avif 800w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-1200.avif 1200w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-800.jpg"
+                srcset="https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-400.jpg 400w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-800.jpg 800w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/2021-10-06_10_16_29_View_west-northwest_from_Kualoa_Point_toward_the_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kualoa_Tal_Panorama.jpg">Hakilon</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -191,15 +223,21 @@ Camping permits required for overnight stays
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/2021-10-06_10_14_19_will_rename_and_categorize_soon_039-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:2021-10-06_10_14_19_View_north_from_Kualoa_Point_toward_nearby_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii.jpg">Famartin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/Kualoa_Ridge_as_seen_from_Kualoa_Park_(16949838616)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Kualoa_Ridge_as_seen_from_Kualoa_Park_(16949838616).jpg">Daniel Ramirez from Honolulu, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/Nice_day_at_Kualoa_Beach_Park_(16340745533)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Nice_day_at_Kualoa_Beach_Park_(16340745533).jpg">Daniel Ramirez from Honolulu, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                        <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/oahu/windward-side/kualoa-regional-park/Starr_050222-4235_Erythrina_variegata-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Starr_050222-4235_Erythrina_variegata.jpg">Forest &amp; Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/2021-10-06_10_14_19_will_rename_and_categorize_soon_039-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:2021-10-06_10_14_19_View_north_from_Kualoa_Point_toward_nearby_mountains_and_along_the_beach_at_Kualoa_Regional_Park_on_Oahu,_Hawaii.jpg">Famartin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Kualoa_Ridge_as_seen_from_Kualoa_Park_(16949838616)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Kualoa_Ridge_as_seen_from_Kualoa_Park_(16949838616).jpg">Daniel Ramirez from Honolulu, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Kualoa_Tal-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Nice_day_at_Kualoa_Beach_Park_(16340745533)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Nice_day_at_Kualoa_Beach_Park_(16340745533).jpg">Daniel Ramirez from Honolulu, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Starr_050222-4235_Erythrina_variegata-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Starr_050222-4235_Erythrina_variegata.jpg">Forest &amp; Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

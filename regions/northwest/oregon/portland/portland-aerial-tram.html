@@ -15,8 +15,24 @@
     <meta name="description" content="Aerial tramway in Portland, Oregon, that connects the city's South Waterfront district and the main Oregon Health & Science University campus, and is one of only two commuter aerial tramways in the US">
     <title>Portland Aerial Tram Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/portland/portland-aerial-tram.html">
-    <link href="../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -123,7 +139,30 @@
         </ol>
       </nav>
     </div>
-    <div id="portland-aerial-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/PortlandTramCar3-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/PortlandTramCar3-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/PortlandTramCar3-400.avif 400w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-800.avif 800w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-1200.avif 1200w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/PortlandTramCar3-800.jpg"
+                srcset="https://images.reduxtraveler.com/PortlandTramCar3-400.jpg 400w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-800.jpg 800w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/PortlandTramCar3-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:PortlandTramCar3.jpg">User:Cacophony</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -210,25 +249,30 @@ A trail along the Willamette River connects the South Waterfront to downtown.
               </div>
 
               <div class="article-grid">
-                      <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Lower_terminal_at_Portland_Aerial_Tram-1000.jpg" alt="Crater Lake Wizard Island South View" style="aspect-ratio: auto 4 / 3" />
-      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Lower_terminal_at_Portland_Aerial_Tram-1000.jpg" width="1000" height="750" alt="Crater Lake Wizard Island South View" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14430073510)-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14430109998)-750.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 3 / 4" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14593706926)-750.jpg" alt="Wall Drug Entrance" style="aspect-ratio: auto 3 / 4" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/PortlandAerialTram10-1000.jpg" width="1000" height="750" alt="Wall Drug Entrance" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14613516211)-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                          <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14613518881)-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-                            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                            <figure class="third-party-img"><img class="deco-img portrait" src="../../../../resources/images/oregon/portland/portland-aerial-tram/Portland_Aerial_Tram_-_Portland,_Oregon_(14636684883)-750.jpg" alt="Wall Drug Entrance" style="aspect-ratio: auto 3 / 4" />
-                                <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/portland/portland-aerial-tram/PortlandAerialTram10-1000.jpg" alt="Wall Drug Entrance" style="aspect-ratio: auto 4 / 3" />
-                                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                        </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14430073510)-1000.jpg" width="1000" height="750" alt="Wall Drug Dinosaur" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14430109998)-750.jpg" width="750" height="1000" alt="Wall Drug Statue" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14593706926)-750.jpg" width="750" height="1000" alt="Wall Drug Entrance" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14613516211)-1000.jpg" width="1000" height="750" alt="Wall Drug Dinosaur" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14613518881)-1000.jpg" width="1000" height="750" alt="Wall Drug Statue" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Portland_Aerial_Tram_-_Portland,_Oregon_(14636684883)-750.jpg" width="750" height="1000" alt="Wall Drug Entrance" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

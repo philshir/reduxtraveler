@@ -15,8 +15,24 @@
     <meta name="description" content="Preserved archaeological villages and cultural landscapes that interpret the history, agriculture, trade, and daily life of the Hidatsa and Mandan peoples.">
     <title>Knife River Indian Villages National Historic Site Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/midwest/north-dakota/knife-river-indian-villages-national-historic-site.html">
-    <link href="../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -124,11 +140,27 @@
     
      <div class="hero">
       <picture>
-        <source media="(max-width: 400px)" srcset="../../../resources/images/north-dakota/knife-river-indian-villages-national-historic-site/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-400.jpg">
-      
-        <source media="(min-width: 401px)" srcset="../../../resources/images/north-dakota/knife-river-indian-villages-national-historic-site/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-1515.jpg">
-        <img fetchpriority="high" src="../../../resources/images/north-dakota/knife-river-indian-villages-national-historic-site/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-400.jpg" alt="" height="300" width="400" class="hero-top-adjusted">
-      </picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-400.avif 400w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-800.avif 800w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-800.jpg"
+                srcset="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-400.jpg 400w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-800.jpg 800w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
       <div class="hero-caption-container">
         <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Knife_River_Indian_Villages_National_Historic_Site_(73c8b3c5-38c2-4f16-8c2a-32f31a0dc6ef).jpg">English:  Victoria Stauffenberg</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
       </div>
@@ -266,11 +298,23 @@ A short path leads to the Knife River and wildlife viewing. It is quiet in the m
       </div>
 
       <div class="article-grid">
-        <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/north-dakota/knife-river-indian-villages-nhs/Knife_River_Indian_Villages_National_Historic_Site_(c4a216be-6604-46b7-936f-b7b15bdcd361)-1000.jpg" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Knife_River_Indian_Villages_National_Historic_Site_(c4a216be-6604-46b7-936f-b7b15bdcd361).jpg">English:  Victoria Stauffenberg</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-            
-        <figure class="third-party-img"><img class="deco-img portrait" src="../../../resources/images/north-dakota/knife-river-indian-villages-nhs/KnifeRiverVillageND-750.jpg" />
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Earthlodge_(04855a71-2de7-4be0-b721-a3b65078a18b)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/KnifeRiverIndianVillagesNHS1-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/KnifeRiverVillageND-750.jpg" width="750" height="1000" loading="lazy" decoding="async" />
           <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:KnifeRiverVillageND.jpg">Plazak</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Knife_River_Earthlodge-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_(4a6153d8-0e9e-4bbe-b5f6-b776e83190eb)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption></figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Knife_River_Indian_Villages_National_Historic_Site_(c4a216be-6604-46b7-936f-b7b15bdcd361)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Knife_River_Indian_Villages_National_Historic_Site_(c4a216be-6604-46b7-936f-b7b15bdcd361).jpg">English:  Victoria Stauffenberg</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
           </div>
       <!-- main -->
     </main>

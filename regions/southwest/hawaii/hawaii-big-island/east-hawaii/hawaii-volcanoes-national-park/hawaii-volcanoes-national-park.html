@@ -15,8 +15,24 @@
     <meta name="description" content="Expansive natural area featuring active volcanoes, lava tubes, craters, and diverse native ecosystems shaped by ongoing geological activity.">
     <title>Hawai'i Volcanoes National Park Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/hawaii-big-island/east-hawaii/hawaii-volcanoes-national-park/hawaii-volcanoes-national-park.html">
-    <link href="../../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -129,10 +145,26 @@
       <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1515.jpg">
-              <img fetchpriority="high" src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.avif 400w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.avif 800w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.jpg"
+                srcset="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg 400w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-800.jpg 800w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Pu%CA%BBu%CA%BB%C5%8D%CA%BB%C5%8D_in_December_2005_(0bf5567e-93ea-4759-ae49-c3f381f6d573).JPG">English:  NPS Photo</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -259,7 +291,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./mau-loa-o-mauna-ulu.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="au Loa o Mauna Ulu" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mauna_Ulu_Lava_Flow._Hawaii_Volcanoes_National_Park_-_panoramio-400.jpg" alt="au Loa o Mauna Ulu" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -282,7 +314,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./chain-of-craters-road.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/chain-of-craters-road/Chain_of_Craters_Road-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Chain_of_Craters_Road-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Chain_of_Craters_Road.JPG">George Mitchell</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -306,7 +338,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./crater-rim-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Crater Rim Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/HAVO_2020_0806_Crater_Rim_Trail_wide_Kīlauea_Overlook_JWei_(50252761497)-400.jpg" alt="Crater Rim Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -329,7 +361,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./halape.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Halapē" width="400" height="300"
+                src="https://images.reduxtraveler.com/Halapē_Tidepools_(30477235087)-400.jpg" alt="Halapē" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -352,7 +384,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./halemaumau.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Halemaʻumaʻu_crater2-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -376,7 +408,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./hilina-pali-overlook.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Hilina Pali Overlook" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hilina_Pali_Overlook-400.jpg" alt="Hilina Pali Overlook" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -399,7 +431,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./hilina-pali-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Hilina Pali Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hilina_Pali-400.jpg" alt="Hilina Pali Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -422,7 +454,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./holei-sea-arch.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/holei-sea-arch/Holei_sea_arch2-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Holei_sea_arch2-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Holei_sea_arch2.jpg">Derek Wolfgram from San Jose, CA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -446,7 +478,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./kau-desert.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/kau-desert/Book-hawaii-vtorov-124-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Book-hawaii-vtorov-124-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Book-hawaii-vtorov-124.jpg">Ivtorov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -470,7 +502,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./ka-aha.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Kaʻaha" width="400" height="300"
+                src="https://images.reduxtraveler.com/HAVO_20181206_Kaaha_Trail_GSantos_(47390277971)-400.jpg" alt="Kaʻaha" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -493,7 +525,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./kilauea-caldera.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/kilauea-crater/Halema‘uma‘u_and_Kīlauea_Caldera-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Halema‘uma‘u_and_Kīlauea_Caldera-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%E2%80%98uma%E2%80%98u_and_K%C4%ABlauea_Caldera.jpg">National Park Service/Ed Shiinoki</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -517,7 +549,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./kilauea-iki.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/kilauea-iki/Kīlauea_Iki_9852096624-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kīlauea_Iki_9852096624-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_Iki_(9852096624).jpg">sota</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -542,7 +574,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./kilauea.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/kilauea/Kilauea_Fissure_8_cone_erupting_on_6-28-2018-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kilauea_Fissure_8_cone_erupting_on_6-28-2018-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Kilauea_Fissure_8_cone_erupting_on_6-28-2018.jpg">United States Geological Survey</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -565,7 +597,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./mauna-loa-cabin.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Mauna Loa Cabin" width="400" height="300"
+                src="https://images.reduxtraveler.com/HAVO_20190929_Mauna_Loa_Summit_Cabin_A_LaValle_(53206410780)-400.jpg" alt="Mauna Loa Cabin" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -588,7 +620,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./mauna-loa-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Mauna Loa Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hikers_descending_Mauna_Loa_Trail_from_Pu‘u_‘Ula‘ula_(43310953700)-400.jpg" alt="Mauna Loa Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -612,7 +644,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./mauna-ulu.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/mauna-ulu/Mauna_Ulu_Lava_Flow._Hawaii_Volcanoes_National_Park_-_panoramio-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mauna_Ulu_Lava_Flow._Hawaii_Volcanoes_National_Park_-_panoramio-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Mauna_Ulu_Lava_Flow._Hawaii_Volcanoes_National_Park_-_panoramio.jpg">Bob Linsdell</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -637,7 +669,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./mauna-ulu-eruption-area.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Mauna Ulu Eruption Area" width="400" height="300"
+                src="https://images.reduxtraveler.com/HAVO_20190523_Hiker_Mauna_Ulu_spatter_ramparts_JWei_(47925230801)-400.jpg" alt="Mauna Ulu Eruption Area" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -660,7 +692,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./moku-aweoweo-caldera.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Mokuʻāweoweo Caldera" width="400" height="300"
+                src="https://images.reduxtraveler.com/2017-Moku'āweoweo-400.jpg" alt="Mokuʻāweoweo Caldera" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -683,7 +715,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./napau-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Nāpau Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mauna_Kea_(33519665976)-400.jpg" alt="Nāpau Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -707,7 +739,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./puu-o-o.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/puu-o-o/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Aerial-view-of-Puʻuʻōʻō-in-December-2005-0bf5567e-93ea-4759-ae49-c3f381f6d573-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Pu%CA%BBu%CA%BB%C5%8D%CA%BB%C5%8D_in_December_2005_(0bf5567e-93ea-4759-ae49-c3f381f6d573).JPG">English:  NPS Photo</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -731,7 +763,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./puna-coast-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Puna Coast Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/Hikers_on_the_Puna_Coast_Trail_(45365972312)-400.jpg" alt="Puna Coast Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -754,7 +786,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./pu-u-loa-petroglyph-trail.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Puʻu Loa Petroglyph Trail" width="400" height="300"
+                src="https://images.reduxtraveler.com/Visitors_at_Pu'uloa_Petroglyphs_(0dba63aa-ef02-49cc-a09a-f07f2a2c5d72)-400.jpg" alt="Puʻu Loa Petroglyph Trail" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -778,7 +810,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./red-hill-cabin.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Red Hill Cabin" width="400" height="300"
+                src="https://images.reduxtraveler.com/Halemaʻumaʻu_crater2-400.jpg" alt="Red Hill Cabin" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -801,7 +833,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./thurston-lava-tube.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="Thurston Lava Tube" width="400" height="300"
+                src="https://images.reduxtraveler.com/Thurston_Lava_Tube_(26836186357)-400.jpg" alt="Thurston Lava Tube" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -824,7 +856,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./volcano-house.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/volcano-house/Volcano_Art_Center-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
+                src="https://images.reduxtraveler.com/Volcano_Art_Center-400.jpg" alt="Crater Lake Rim Drive" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Volcano_Art_Center.jpg">W Nowicki</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -848,7 +880,7 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
               <a href="./apua-point.html">
               <img
                 class="trail-img"
-                src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/halemaumau/Halemaʻumaʻu_crater2-400.jpg" alt="ʻĀpua Point" width="400" height="300"
+                src="https://images.reduxtraveler.com/Palm_tree_campsite_at_‘Āpua_Point_(31541803278)-400.jpg" alt="ʻĀpua Point" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_crater2.jpg">Hawaii Volcano Observatory, USGS</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -869,11 +901,12 @@ Year-round; best visited in spring and fall for mild weather and fewer crowds
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/Puna-Ka'u_Historic_District,_Hawaii_Volcanoes_National_Park_-_Pu`u_Loa_petroglyphs_1-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Puna-Ka%27u_Historic_District,_Hawaii_Volcanoes_National_Park_-_Pu%60u_Loa_petroglyphs_1.jpg">MPSharwood</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/hawaii-big-island/hawaii-volcanoes-national-park/Thurston_lava_tube-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Thurston_lava_tube.jpg">Dave Bunnell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Puna-Ka'u_Historic_District,_Hawaii_Volcanoes_National_Park_-_Pu`u_Loa_petroglyphs_1-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Puna-Ka%27u_Historic_District,_Hawaii_Volcanoes_National_Park_-_Pu%60u_Loa_petroglyphs_1.jpg">MPSharwood</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Thurston_lava_tube-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Thurston_lava_tube.jpg">Dave Bunnell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

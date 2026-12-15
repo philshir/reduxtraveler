@@ -15,8 +15,24 @@
     <meta name="description" content="Remote coastal village surrounded by tropical rainforest, waterfalls, and black sand beaches, accessible by a winding scenic highway.">
     <title>Hana Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/east-maui/hana/hana.html">
-    <link href="../../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -130,10 +146,26 @@
  <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../../resources/images/hawaii/maui/hana/road-to-hana/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../../resources/images/hawaii/maui/hana/road-to-hana/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-1515.jpg">
-              <img fetchpriority="high" src="../../../../../../resources/images/hawaii/maui/hana/road-to-hana/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg" alt="Golden Gate Bridge viewed from Baker Beach, San Francisco, California" height="300" width="400">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.avif 400w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-800.avif 800w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-800.jpg"
+                srcset="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg 400w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-800.jpg 800w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
             </picture>
     <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:HanaBeachPark.jpg">Travisthurston</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -155,7 +187,7 @@
       <a href="./hookipa.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/hookipa/Hookipa_Beach_(3521261612)-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Hookipa_Beach_3521261612-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hookipa_Beach_(3521261612).jpg">Christopher Michel</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -178,7 +210,7 @@
       <a href="./kahanu-garden.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/kahanu-garden/Maui-Piilanihale-canoehouse-enclosure-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Maui-Piilanihale-canoehouse-enclosure-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui-Piilanihale-canoehouse-enclosure.JPG">Joel Bradshaw</a>, CC0, via Wikimedia Commons; Image Size Adjusted</p>
@@ -200,7 +232,7 @@
       <a href="./kaumahina-state-wayside-park.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/kaumahina/Starr-090618-1118-Epipremnum_pinnatum-climbing_Eucalyptus_trees-Kaumahina_Wayside_Hana_Hwy-Maui_(24338837373)-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Starr-090618-1118-Epipremnum_pinnatum-climbing_Eucalyptus_trees-Kaumahina_Wayside_Hana_Hwy-Maui_24338837373-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starr-090618-1118-Epipremnum_pinnatum-climbing_Eucalyptus_trees-Kaumahina_Wayside_Hana_Hwy-Maui_(24338837373).jpg">Forest &amp; Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/deed.en">CC BY 3.0 US</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -222,7 +254,7 @@
       <a href="./keanae-arboretum.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/keanae-arboretum/Rainbow-eucalyptus-Keanae-Arboretum-Maui-Trailblazer-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Rainbow-eucalyptus-Keanae-Arboretum-Maui-Trailblazer-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Rainbow-eucalyptus-Keanae-Arboretum-Maui-Trailblazer.jpg">Janine Sprout</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -245,7 +277,7 @@
       <a href="./puaa-kaa-state-wayside-park.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/puaa-kaa/Starr-140222-0353-Dicranopteris_linearis-habit_with_waterfall_and_pool-Puaa_Kaa_Hana_Hwy-Maui_(25147393361)-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Starr-140222-0353-Dicranopteris_linearis-habit_with_waterfall_and_pool-Puaa_Kaa_Hana_Hwy-Maui_25147393361-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starr-140222-0353-Dicranopteris_linearis-habit_with_waterfall_and_pool-Puaa_Kaa_Hana_Hwy-Maui_(25147393361).jpg">Forest &amp; Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/deed.en">CC BY 3.0 US</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -267,7 +299,7 @@
       <a href="./road-to-hana.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/hana/road-to-hana/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_(Maui_County,_Hawaii).jpg">Jet Lowe</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -288,7 +320,7 @@
       <a href="./waianapanapa-state-park.html">
       <img
         class="trail-img"
-        src="../../../../../../resources/images/hawaii/maui/waianapanapa-state-park/20190213_SKJ0839-400.jpg" width="400" height="300"
+        src="https://images.reduxtraveler.com/20190213_SKJ0839-400.jpg" width="400" height="300"
       />
     </a>
     <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:20190213_SKJ0839.jpg">Theskuj</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -352,11 +384,12 @@
          
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/maui/hana/Hana_Lava_tube_garden_(43923295880)-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hana_Lava_tube_garden_(43923295880).jpg">dronepicr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../../resources/images/hawaii/maui/hana/HanaBeachPark-1515.jpg" style="aspect-ratio: auto 1515 / 1136" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:HanaBeachPark.jpg">Travisthurston</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Hana_Lava_tube_garden_(43923295880)-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Hana_Lava_tube_garden_(43923295880).jpg">dronepicr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/HanaBeachPark-1515.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:HanaBeachPark.jpg">Travisthurston</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons ; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

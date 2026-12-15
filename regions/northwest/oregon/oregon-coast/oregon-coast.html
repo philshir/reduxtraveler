@@ -16,7 +16,24 @@
     <title>Oregon Coast Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/oregon-coast/oregon-coast.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Chetco_Point-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Chetco_Point-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Chetco_Point-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Chetco_Point-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Chetco_Point-400.avif 400w,
+                        https://images.reduxtraveler.com/Chetco_Point-800.avif 800w,
+                        https://images.reduxtraveler.com/Chetco_Point-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Chetco_Point-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Chetco_Point-800.jpg"
+                srcset="https://images.reduxtraveler.com/Chetco_Point-400.jpg 400w,
+                        https://images.reduxtraveler.com/Chetco_Point-800.jpg 800w,
+                        https://images.reduxtraveler.com/Chetco_Point-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Chetco_Point-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -147,7 +180,7 @@
       <div class="best-location-card-flex-itinerary-links">
         <div class='best-location-card-state-loc-itinerary'>
           <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
-            <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-400.jpg" alt="Oregon Coast" width="400" height="300" >
+            <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/Chetco_Point-400.jpg" alt="Oregon Coast" width="400" height="300" >
           </a>
           <div class="best-location-card-state-info">
             <a href="../../../../itineraries/northwest-itineraries/portland-oregon-coast-columbia-river-gorge-5-day-itinerary.html">
@@ -157,7 +190,7 @@
         </div>
         <div class='best-location-card-state-loc-itinerary'>
           <a href="../../../../itineraries/northwest-itineraries/oregon-coast-3-day-itinerary.html">
-            <img class="img-cards-main-loc-state-itinerary" src="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-400.jpg" alt="Oregon Coast" width="400" height="300" >
+            <img class="img-cards-main-loc-state-itinerary" src="https://images.reduxtraveler.com/Chetco_Point-400.jpg" alt="Oregon Coast" width="400" height="300" >
           </a>
           <div class="best-location-card-state-info">
             <a href="../../../../itineraries/northwest-itineraries/oregon-coast-3-day-itinerary.html">
@@ -174,7 +207,7 @@
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./cannon-beach.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/cannon-beach/Surfer_near_Haystack_Rock,_2020-400.jpg" alt="Cannon Beach" width="400" height="300" ></a>
+          <a href="./cannon-beach.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Surfer_near_Haystack_Rock,_2020-400.jpg" alt="Cannon Beach" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./cannon-beach.html">
             <p class="state-card-title">Cannon Beach</p>
@@ -184,7 +217,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./haystack-rock.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/haystack-rock/haystack-rock-hero-400.jpg" alt="Haystack Rock" width="400" height="300" ></a>
+          <a href="./haystack-rock.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Surfer_near_Haystack_Rock,_2020-400.jpg" alt="Haystack Rock" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./haystack-rock.html">
             <p class="state-card-title">Haystack Rock</p>
@@ -194,7 +227,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./astoria.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/astoria-or/Astoria_from_the_Astoria_Column,_Dec._2011-400.jpg" alt="Astoria" width="400" height="300" ></a>
+          <a href="./astoria.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Astoria_from_the_Astoria_Column,_Dec._2011-400.jpg" alt="Astoria" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./astoria.html">
             <p class="state-card-title">Astoria</p>
@@ -204,7 +237,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./ecola-state-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Crescent_Beach_and_Cannon_Beach,_Oregon,_from_Ecola_State_Park,_U.S.A-400.jpg" alt="Ecola State Park" width="400" height="300" ></a>
+          <a href="./ecola-state-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-400.jpg" alt="Ecola State Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./ecola-state-park.html">
             <p class="state-card-title">Ecola State Park</p>
@@ -214,7 +247,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./cape-perpetua.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/cape-perpetua/Cape_Perpetua_at_Pacific_Coast_in_Oregon_1-400.jpg" alt="Cape Perpetua" width="400" height="300" ></a>
+          <a href="./cape-perpetua.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Cape_Perpetua_at_Pacific_Coast_in_Oregon_1-400.jpg" alt="Cape Perpetua" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./cape-perpetua.html">
             <p class="state-card-title">Cape Perpetua</p>
@@ -224,7 +257,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./oregon-dunes-national-recreation-area.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/oregon-dunes-national-recreation-area/Oregon_Dunes_National_Recreation_Area-400.jpg" alt="Oregon Dunes National Recreation Area" width="400" height="300" ></a>
+          <a href="./oregon-dunes-national-recreation-area.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Oregon_Dunes_National_Recreation_Area-400.jpg" alt="Oregon Dunes National Recreation Area" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./oregon-dunes-national-recreation-area.html">
             <p class="state-card-title">Oregon Dunes National Recreation Area</p>
@@ -234,7 +267,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./samuel-h-boardman-state-scenic-corridor.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/samuel-h-boardman-state-scenic-corridor/Natural_Bridges_Cove_-_Boardman_State_Park,_Oregon-400.jpg" alt="Samuel H. Boardman State Scenic Corridor" width="400" height="300" ></a>
+          <a href="./samuel-h-boardman-state-scenic-corridor.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Natural_Bridges_Cove_-_Boardman_State_Park,_Oregon-400.jpg" alt="Samuel H. Boardman State Scenic Corridor" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./samuel-h-boardman-state-scenic-corridor.html">
             <p class="state-card-title">Samuel H. Boardman State Scenic Corridor</p>
@@ -244,7 +277,7 @@
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./shore-acres-state-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/oregon/oregon-coast/shore-acres-state-park/Waves,_rocks_at_Shore_Acres_State_Park-400.jpg" alt="Shore Acres State Park" width="400" height="300" ></a>
+          <a href="./shore-acres-state-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Waves,_rocks_at_Shore_Acres_State_Park-400.jpg" alt="Shore Acres State Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./shore-acres-state-park.html">
             <p class="state-card-title">Shore Acres State Park</p>
@@ -271,7 +304,7 @@
               <a href="./astoria.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/astoria/Astoria_from_the_Astoria_Column,_Dec._2011-400.jpg" alt="broad"
+                src="https://images.reduxtraveler.com/Astoria_from_the_Astoria_Column,_Dec._2011-400.jpg" alt="broad"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Astoria_from_the_Astoria_Column,_Dec._2011.JPG">Another Believer</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -292,7 +325,7 @@
               <a href="./bolon-island-tideways-state-scenic-corridor.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/bolon-island-tideways-state-scenic-corridor/Bolon_Island_dock_-_panoramio-400.jpg" alt="broad" width="400" height="300"
+                src="https://images.reduxtraveler.com/Bolon_Island_dock_-_panoramio-400.jpg" alt="broad" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Bolon_Island_dock_-_panoramio.jpg">A&#039;eron Blackman</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -312,7 +345,7 @@
                 <a href="./cannon-beach.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cannon-beach/Surfer_near_Haystack_Rock,_2020-400.jpg" alt="getty-museum" width="400" height="300"
+                src="https://images.reduxtraveler.com/Surfer_near_Haystack_Rock,_2020-400.jpg" alt="getty-museum" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Surfer_near_Haystack_Rock,_2020.jpg">Richardmouser</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -333,7 +366,7 @@
               <a href="./cape-arago-lighthouse.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cape-arego-light/The_Cape_Arago_Light-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/The_Cape_Arago_Light-400.jpg" alt="getty-villa" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:The_Cape_Arago_Light.jpg">Daniel Holihan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -354,7 +387,7 @@
               <a href="./cape-arago-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cape-arago-state-park/Cape_Arago_Overlook-400.jpg" alt="getty-villa" width="400" height="300"
+                src="https://images.reduxtraveler.com/Cape_Arago_Overlook-400.jpg" alt="getty-villa" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Cape_Arago_Overlook.jpg">Debbie Tegtmeier</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -374,7 +407,7 @@
               <a href="./cape-blanco.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cape-blanco/Cape_Blanco_and_Lighthouse-400.jpg" alt="griffith-observatory" width="400" height="300"
+                src="https://images.reduxtraveler.com/Cape_Blanco_and_Lighthouse-400.jpg" alt="griffith-observatory" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Cape_Blanco_and_Lighthouse.JPG">Adbar</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -394,7 +427,7 @@
                 <a href="./cape-perpetua.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cape-perpetua/Cape_Perpetua_at_Pacific_Coast_in_Oregon_1-400.jpg" alt="grove-farmers-market" width="400" height="300"
+                src="https://images.reduxtraveler.com/Cape_Perpetua_at_Pacific_Coast_in_Oregon_1-400.jpg" alt="grove-farmers-market" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Cape_Perpetua_at_Pacific_Coast_in_Oregon_1.jpg">Jeffhollett</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -415,7 +448,7 @@
               <a href="./cascade-head.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/cascade-head/USFWS_cascade_head_(23768226491)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/USFWS_cascade_head_23768226491-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:USFWS_cascade_head_(23768226491).jpg">USFWS - Pacific Region</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -436,7 +469,7 @@
               <a href="./chetco-point.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/chetco-point/Chetco_Point-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Chetco_Point-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Chetco_Point.jpg">Cacophony</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -457,7 +490,7 @@
               <a href="./devils-punch-bowl-state-natural-area.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/devils-punch-bowl-state-natural-area/Otter_Rock,_OR_-_Devil's_Punchbowl_02_(19313457563)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Otter_Rock,_OR_-_Devils_Punchbowl_02_19313457563-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Otter_Rock,_OR_-_Devil%27s_Punchbowl_02_(19313457563).jpg">Joe Mabel</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -478,7 +511,7 @@
               <a href="./ecola-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/ecola-state-park/Crescent_Beach_and_Cannon_Beach,_Oregon,_from_Ecola_State_Park,_U.S.A-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_media601-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Crescent_Beach_and_Cannon_Beach,_OR_-_Flickr_-_Mac_H_(media601).jpg">Mac H (media601)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -499,7 +532,7 @@
               <a href="./face-rock-state-scenic-viewpoint.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/face-rock-state-scenic-viewpoint/Face_rock_(6836463245)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Face_rock_6836463245-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Face_rock_(6836463245).jpg">John Fowler from Placitas, NM, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -520,7 +553,7 @@
               <a href="./floras-lake.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/floras-lake/Floras_Lake_(32731645674)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Floras_Lake_32731645674-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Floras_Lake_(32731645674).jpg">Bureau of Land Management Oregon and Washington from Portland, America</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -541,7 +574,7 @@
               <a href="./harris-beach-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/harris-beach-state-park/Harris_Beach_arch_-_panoramio-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Harris_Beach_arch_-_panoramio-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Harris_Beach_arch_-_panoramio.jpg">Dicie Hinaga</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -562,7 +595,7 @@
               <a href="./humbug-mountain.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/humbug-mountain/Banshee_Hill_Dune-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Banshee_Hill_Dune-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Banshee_Hill_Dune.jpg">Themom51</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -583,7 +616,7 @@
               <a href="./jessie-m-honeyman-memorial-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/jessie-m-honeyman-memorial-state-park/Lily_Lake_in_Honeyman_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Lily_Lake_in_Honeyman_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Lily_Lake_in_Honeyman_State_Park.jpg">Only in Oregon</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -604,7 +637,7 @@
               <a href="./lewis-and-clark-salt-works.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/lewis-and-clark-national-historical-park/Fort_Clatsop_-_Lewis_and_Clark_Natl_Historic_Site_1-1515.jpg" alt="Lewis & Clark Salt Works" width="1515" height="1136"
+                src="https://images.reduxtraveler.com/Lewis_and_Clark_Salt_Works_oven-400.jpg" alt="Lewis & Clark Salt Works" width="1515" height="1136"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Fort_Clatsop_-_Lewis_and_Clark_Natl_Historic_Site_(1).jpg">Jrozwado</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -625,7 +658,7 @@
               <a href="./lewis-and-clark-national-historical-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/lewis-and-clark-national-historical-park/Fort_Clatsop_-_Lewis_and_Clark_Natl_Historic_Site_(1)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Fort_Clatsop_-_Lewis_and_Clark_Natl_Historic_Site_1-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Fort_Clatsop_-_Lewis_and_Clark_Natl_Historic_Site_(1).jpg">Jrozwado</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -646,7 +679,7 @@
               <a href="./oregon-dunes-national-recreation-area.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/oregon-dunes-national-recreation-area/Oregon_Dunes_National_Recreation_Area-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Oregon_Dunes_National_Recreation_Area-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Oregon_Dunes_National_Recreation_Area.jpg">Themom51</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -667,7 +700,7 @@
               <a href="./oregon-islands-national-wildlife-refuge.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/oregon-islands-national-wildlife-refuge/Down_the_entire_coast_of_Oregon,_on_Hwy_101_-_windlown_sand_along_the_coast_near_Brookings_-_(28758210525)-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Down_the_entire_coast_of_Oregon,_on_Hwy_101_-_windlown_sand_along_the_coast_near_Brookings_-_28758210525-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Down_the_entire_coast_of_Oregon,_on_Hwy_101_-_windlown_sand_along_the_coast_near_Brookings_-_(28758210525).jpg">Murray Foubister</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -688,7 +721,7 @@
               <a href="./port-orford-heads-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/port-orford-head-state-park/Port_Orford_Heads_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Port_Orford_Heads_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Port_Orford_Heads_State_Park.jpg">Don Henise</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -709,7 +742,7 @@
               <a href="./samuel-h-boardman-state-scenic-corridor.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/samuel-h-boardman-state-scenic-corridor/Natural_Bridges_Cove_-_Boardman_State_Park,_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Natural_Bridges_Cove_-_Boardman_State_Park,_Oregon-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Natural_Bridges_Cove_-_Boardman_State_Park,_Oregon.jpg">Rick McCharles</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -730,7 +763,7 @@
               <a href="./shore-acres-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/shore-acres-state-park/Waves,_rocks_at_Shore_Acres_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Waves,_rocks_at_Shore_Acres_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Waves,_rocks_at_Shore_Acres_State_Park.jpg">Finetooth</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -751,7 +784,7 @@
               <a href="./sunset-bay-state-park.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/sunset-bay-state-park/Seagull_in_flight_at_Sunset_Bay_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
+                src="https://images.reduxtraveler.com/Seagull_in_flight_at_Sunset_Bay_State_Park-400.jpg" alt="hollywood-sign" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Seagull_in_flight_at_Sunset_Bay_State_Park.jpg">RickObst</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -772,7 +805,7 @@
               <a href="./tillamook.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/oregon/oregon-coast/tillamook/Tillamook_Cheese_Factory_(27456112394)-400.jpg" alt="hollywood-sign"
+                src="https://images.reduxtraveler.com/Tillamook_Cheese_Factory_27456112394-400.jpg" alt="hollywood-sign"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Tillamook_Cheese_Factory_(27456112394).jpg">Meghan Naxer from Eugene, OR, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -843,22 +876,27 @@
         
 
             <div class="article-grid">
-              <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/Bandon_Oregon_beach_2-1000.jpg" alt="hollywood-blvd" style="aspect-ratio: auto 4 / 3" />
-                <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/BattleRockCityPark-1000.jpg" alt="tcl-chinese-theater" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/Coquille_lighthouse_color-1000.jpg" alt="rodeo-drive" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                        <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/HecetaHeadLightOR-1000.jpg" alt="malibu" style="aspect-ratio: auto 4 / 3" />
-                          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Bandon_Oregon_beach_2-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="hollywood-blvd" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                          <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/Oregon_North_Coast-1000.jpg" alt="tcl-chinese-theater" style="aspect-ratio: auto 4 / 3" />
-                            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                            <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/Starfish_and_sea_anemone-1000.jpg" alt="rodeo-drive" style="aspect-ratio: auto 4 / 3" />
-                                <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                                <figure class="third-party-img"><img class="deco-img" src="../../../../resources/images/oregon/oregon-coast/Yachats_beach-1000.jpg" alt="malibu" style="aspect-ratio: auto 4 / 3" />
-                                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-        </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/BattleRockCityPark-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="tcl-chinese-theater" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Coquille_lighthouse_color-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="rodeo-drive" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/HecetaHeadLightOR-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="malibu" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Oregon_North_Coast-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="tcl-chinese-theater" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Starfish_and_sea_anemone-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="rodeo-drive" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Yachats_beach-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="malibu" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
     </main>
     <footer>
       <div class="footer-container">

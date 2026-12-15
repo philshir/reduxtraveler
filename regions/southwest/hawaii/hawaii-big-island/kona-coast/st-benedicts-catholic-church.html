@@ -15,8 +15,24 @@
     <meta name="description" content="Historic hillside church adorned with vibrant frescoes painted by a Belgian priest to teach biblical stories to early Hawaiian converts.">
     <title>St. Benedict's Catholic Church Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/hawaii-big-island/kona-coast/st-benedicts-catholic-church.html">
-    <link href="../../../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -125,7 +141,30 @@
   </ol>
 </nav>
     </div>
-    <div id="st-benedicts-hi-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-400.avif 400w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-800.avif 800w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-1200.avif 1200w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-800.jpg"
+                srcset="https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-400.jpg 400w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-800.jpg 800w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/St._Benedicts_Catholic_Church_Hawaii_86-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:St._Benedict%27s_Catholic_Church_(Hawaii)_86.jpg">Gillfoto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -186,13 +225,15 @@ Donations appreciated to support preservation and outreach
           </div>
             
               <div class="article-grid">
-                <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/hawaii-big-island/kona/st-benedicts-catholic-church/Exterior_St._Benedict's_Catholic_Church_Honaunau-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                  <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Exterior_St._Benedict%27s_Catholic_Church_Honaunau.jpg">Maryhedengren</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-                  <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/hawaii-big-island/kona/st-benedicts-catholic-church/Inside_view_of_the_church-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Inside_view_of_the_church.jpg">Nnachappa64</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../../../resources/images/hawaii/hawaii-big-island/kona/st-benedicts-catholic-church/Painted_Church_127-1000.jpg" style="aspect-ratio: auto 4 / 3" />
-                        <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Painted_Church_127.jpg">Gillfoto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
-  </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Exterior_St._Benedict's_Catholic_Church_Honaunau-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Exterior_St._Benedict%27s_Catholic_Church_Honaunau.jpg">Maryhedengren</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Inside_view_of_the_church-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Inside_view_of_the_church.jpg">Nnachappa64</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Painted_Church_127-1000.jpg" width="1000" height="750" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Painted_Church_127.jpg">Gillfoto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
         
     
       <!-- main -->

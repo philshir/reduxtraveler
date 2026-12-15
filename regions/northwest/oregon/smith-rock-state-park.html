@@ -15,8 +15,24 @@
     <meta name="description" content="State park located in central Oregon's High Desert is popular for sport climbing, traditional climbing, multi-pitch climbing, and bouldering">
     <title>Smith Rock State Park Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/northwest/oregon/smith-rock-state-park.html">
-    <link href="../../../index.css" type=text/css rel="stylesheet"> <link
-    href="../../../hero.css" type=text/css rel="stylesheet">
+    <link href="../../../index.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
     <script
       src="https://kit.fontawesome.com/ea97e0442a.js"
       crossorigin="anonymous"
@@ -122,7 +138,30 @@
         </ol>
       </nav>
     </div>
-    <div id="smith-rock-or-hero" class="hero"><div class="hero-caption-container">
+    <div class="hero">
+            <picture>
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-400.avif 400w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-800.avif 800w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-1200.avif 1200w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-800.jpg"
+                srcset="https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-400.jpg 400w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-800.jpg 800w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_1-1600.jpg 1600w"
+                alt="" width="1200" height="900" class="hero-img">
+            </picture>
+      <div class="hero-caption-container">
       <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Smith_Rock_State_Park_-_Flickr_-_J_K_Amero_(1).jpg">Joan Amero from Sisters OR</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
     </div></div>
     </header>
@@ -274,17 +313,18 @@ This trail climbs to the park's high point for views of the Cascade volcanoes an
                 </div>
 
                 <div class="article-grid">
-                        <figure class="third-party-img"><img class="deco-img portrait" src="../../../resources/images/oregon/smith-rock-state-park/Monkey_Face-Smith_Rock_SP-750.jpg" alt="Crater Lake Wizard Island South View" style="aspect-ratio: auto 3 / 4" />
-      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Crooked_River_at_Smith_Rock_State_Park_in_Oregon_2-1000.jpg" width="1000" height="750" alt="Crater Lake Observation Deck" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-              <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/smith-rock-state-park/Crooked_River_at_Smith_Rock_State_Park_in_Oregon_2-1000.jpg" alt="Crater Lake Observation Deck" style="aspect-ratio: auto 4 / 3" />
-            <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+        <figure class="third-party-img"><img class="deco-img portrait" src="https://images.reduxtraveler.com/Monkey_Face-Smith_Rock_SP-750.jpg" width="750" height="1000" alt="Crater Lake Wizard Island South View" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
 
-                  <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/smith-rock-state-park/Monkey_Face_Rock,_Oregon_2005-1000.jpg" alt="Wall Drug Dinosaur" style="aspect-ratio: auto 4 / 3" />
-                    <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-                    <figure class="third-party-img"><img class="deco-img" src="../../../resources/images/oregon/smith-rock-state-park/Smith_Rock_State_Park_view-1000.jpg" alt="Wall Drug Statue" style="aspect-ratio: auto 4 / 3" />
-                      <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
-      </div>
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Monkey_Face_Rock,_Oregon_2005-1000.jpg" width="1000" height="750" alt="Wall Drug Dinosaur" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+
+        <figure class="third-party-img"><img class="deco-img" src="https://images.reduxtraveler.com/Smith_Rock_State_Park_view-1000.jpg" width="1000" height="750" alt="Wall Drug Statue" loading="lazy" decoding="async" />
+          <figcaption class="cap"></figcaption><a href="https://commons.wikimedia.org/wiki/File:Big-hole-08-07-2010-roger-peterson-035_(5614657554).jpg">Forest Service Northern Region from Missoula, MT, USA</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</figure>
+          </div>
       <!-- main -->
     </main>
     <footer>

@@ -16,7 +16,24 @@
     <title>Maui Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/maui.html">
     <link href="../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -122,10 +139,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../resources/images/hawaii/maui/waianapanapa-state-park/20190213_SKJ0839-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../resources/images/hawaii/maui/waianapanapa-state-park/20190213_SKJ0839-1515.jpg">
-              <img fetchpriority="high" src="../../../../resources/images/hawaii/maui/waianapanapa-state-park/20190213_SKJ0839-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/20190213_SKJ0839-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/20190213_SKJ0839-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/20190213_SKJ0839-400.avif 400w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-800.avif 800w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-1200.avif 1200w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/20190213_SKJ0839-800.jpg"
+                srcset="https://images.reduxtraveler.com/20190213_SKJ0839-400.jpg 400w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-800.jpg 800w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/20190213_SKJ0839-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -149,7 +182,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         <h2 class="best-location-card-title">Top Locations</h2>
        <ul class="best-location-card-flex">
         <li class='best-location-card-state-loc'>
-          <a href="./east-maui/haleakala-national-park/haleakala-national-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/haleakala-national-park/Mount_Haleakala_Crater_Maui_Hawaii_45740764101-400.jpg" alt="Haleakala National Park" width="400" height="300" ></a>
+          <a href="./east-maui/haleakala-national-park/haleakala-national-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Mount_Haleakala_Crater_Maui_Hawaii_45740764101-400.jpg" alt="Haleakala National Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-maui/haleakala-national-park/haleakala-national-park.html">
             <p class="state-card-title">Haleakala National Park</p>
@@ -159,7 +192,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-maui/hana/road-to-hana.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/hana/road-to-hana/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg" alt="Road to Hana" width="400" height="300" ></a>
+          <a href="./east-maui/hana/road-to-hana.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Hana_Belt_Road,_Between_Haiku_and_Kaipahulu,_Hana_vicinity_Maui_County,_Hawaii-400.jpg" alt="Road to Hana" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-maui/hana/road-to-hana.html">
             <p class="state-card-title">Road to Hana</p>
@@ -169,7 +202,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./west-maui/lahaina/lahaina.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/lahaina/Lahaina_(15622525458)-400.jpg" alt="Lahaina" width="400" height="300" ></a>
+          <a href="./west-maui/lahaina/lahaina.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Lahaina_15622525458-400.jpg" alt="Lahaina" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./west-maui/lahaina/lahaina.html">
             <p class="state-card-title">Lahaina</p>
@@ -179,7 +212,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./west-maui/molokini-crater.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/molokini-crater/Snorkeling_in_Molokini_(Unsplash)-400.jpg" alt="Molokini Crater" width="400" height="300" ></a>
+          <a href="./west-maui/molokini-crater.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Snorkeling_in_Molokini_Unsplash-400.jpg" alt="Molokini Crater" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./west-maui/molokini-crater.html">
             <p class="state-card-title">Molokini Crater</p>
@@ -189,7 +222,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./west-maui/kaanapali/kaanapali.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" alt="Kaanapali" width="400" height="300" ></a>
+          <a href="./west-maui/kaanapali/kaanapali.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" alt="Kaanapali" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./west-maui/kaanapali/kaanapali.html">
             <p class="state-card-title">Kaanapali</p>
@@ -199,7 +232,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./central-maui/iao-valley.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" alt="Iao Valley" width="400" height="300" ></a>
+          <a href="./central-maui/iao-valley.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" alt="Iao Valley" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./central-maui/iao-valley.html">
             <p class="state-card-title">Iao Valley</p>
@@ -209,7 +242,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-maui/hana/waianapanapa-state-park.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/waianapanapa-state-park/20190213_SKJ0839-400.jpg" alt="Wai'anapanapa State Park" width="400" height="300" ></a>
+          <a href="./east-maui/hana/waianapanapa-state-park.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/20190213_SKJ0839-400.jpg" alt="Wai'anapanapa State Park" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-maui/hana/waianapanapa-state-park.html">
             <p class="state-card-title">Wai'anapanapa State Park</p>
@@ -219,7 +252,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
         </li>
 
         <li class='best-location-card-state-loc'>
-          <a href="./east-maui/haleakala-national-park/pipiwai-trail.html"><img class="img-cards-main-loc-state" src="../../../../resources/images/hawaii/maui/haleakala-national-park/pipiwai-trail/Bamboo_forest,_Pipiwai_Trail-400.jpg" alt="Pipiwai Trail" width="400" height="300" ></a>
+          <a href="./east-maui/haleakala-national-park/pipiwai-trail.html"><img class="img-cards-main-loc-state" src="https://images.reduxtraveler.com/Bamboo_forest,_Pipiwai_Trail-400.jpg" alt="Pipiwai Trail" width="400" height="300" ></a>
           <div class="best-location-card-state-info">
             <a href="./east-maui/haleakala-national-park/pipiwai-trail.html">
             <p class="state-card-title">Pipiwai Trail</p>
@@ -239,7 +272,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
               <a href="./central-maui/central-maui.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">
@@ -262,7 +295,7 @@ Volcanic island shaped by two massive shield volcanoes and a central valley, fea
               <a href="./east-maui/east-maui.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/maui/haleakala-national-park/Mount_Haleakala_Crater_Maui_Hawaii_45740764101-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Mount_Haleakala_Crater_Maui_Hawaii_45740764101-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">
@@ -285,7 +318,7 @@ Lush and remote region defined by rainforest-covered cliffs, cascading waterfall
               <a href="./west-maui/west-maui.html">
               <img
                 class="trail-img"
-                src="../../../../resources/images/hawaii/maui/kaanapali/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kaanapali_Strand_Maui,_Hawaii_30800247247-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption">

@@ -16,7 +16,24 @@
     <title>Central Maui Travel Guide | Redux Traveler</title>
     <link rel="canonical" href="https://www.reduxtraveler.com/regions/southwest/hawaii/maui/central-maui/central-maui.html">
     <link href="../../../../../index.css" type=text/css rel="stylesheet">
-    <link href="../../../../../hero.css" type=text/css rel="stylesheet">
+    <link rel="preconnect" href="https://images.reduxtraveler.com">
+    <style>
+      /* responsive hero: full 4:3 image on phones; from 445px up the image fills the
+         fixed .hero height set in index.css (325/450/550px), using the 2.4:1 crop from 1100px up */
+      .hero .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      @media only screen and (min-width: 445px) {
+        .hero .hero-img {
+          height: 100%;
+          object-fit: cover;
+          object-position: center 30%;
+        }
+      }
+    </style>
+   
     <script src="https://kit.fontawesome.com/ea97e0442a.js" crossorigin="anonymous"></script>
     
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
@@ -123,10 +140,26 @@
         <div class="hero">
           
             <picture>
-              <source media="(max-width: 400px)" srcset="../../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg">
-            
-              <source media="(min-width: 401px)" srcset="../../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-1515.jpg">
-              <img fetchpriority="high" src="../../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" alt="Alaska Bush" height="300" width="400" class="hero-top-adjusted">
+              <!-- 1100px and up: wide crop -->
+              <source media="(min-width: 1100px)" type="image/avif" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-wide-1600.avif 1600w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-wide-2400.avif 2400w">
+              <source media="(min-width: 1100px)" width="2400" height="1000" sizes="(max-width: 1320px) 1320px, 100vw"
+                srcset="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-wide-1600.jpg 1600w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-wide-2400.jpg 2400w">
+              <!-- under 1100px: full 4:3 image -->
+              <source type="image/avif" sizes="100vw"
+                srcset="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.avif 400w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-800.avif 800w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-1200.avif 1200w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-1600.avif 1600w">
+              <img fetchpriority="high" sizes="100vw"
+                src="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-800.jpg"
+                srcset="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg 400w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-800.jpg 800w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-1200.jpg 1200w,
+                        https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-1600.jpg 1600w"
+                alt="Alaska Bush" width="1200" height="900" class="hero-img">
             </picture>
             <div class="hero-caption-container caption-stack">
             <p class="caption"><span class="caption-title">Golden Gate Bridge from Baker Beach, San Francisco, CA</span></p>
@@ -153,7 +186,7 @@ Region featuring a mix of historic towns, lush valleys, cultural landmarks, and 
               <a href="./alexander-and-baldwin-sugar-museum.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/alexander-and-baldwin-sugar-museum/Maui-Puunene-Sugar-Museum-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Maui-Puunene-Sugar-Museum-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Maui-Puunene-Sugar-Museum.JPG">Joel Bradshaw</a>, Public domain, via Wikimedia Commons; Image Size Adjusted</p>
@@ -175,7 +208,7 @@ Region featuring a mix of historic towns, lush valleys, cultural landmarks, and 
               <a href="./hale-hoikeike.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/hale-hoikeike/Bailey_House_Maui-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Bailey_House_Maui-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Bailey_House_Maui.jpg">Oscar O Oscar</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -196,7 +229,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./halekii-pihana-heiau.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/halekii-pihana-heiau-state-monument/Haleki'i-Pihana_Heiau_State_Monument-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Halekii-Pihana_Heiau_State_Monument-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Haleki%27i-Pihana_Heiau_State_Monument.JPG">293.xx.xxx.xx</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -217,7 +250,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./iao-valley.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/iao-valley/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:2011_Oct_02_Iao_Valley_Mountainside_Panorama_crop.jpg">Mark Fickett</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -238,7 +271,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./kaahumanu-church.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/kaahumanu-church/Ka'ahumanu_Church_in_Maui-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Kaahumanu_Church_in_Maui-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Ka%27ahumanu_Church_in_Maui.jpg">Amy Young</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -259,7 +292,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./kahului.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/kahului/Starr-050307-0213-Prosopis_pallida-habitat-Kahului_airport-Maui_24444544890-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Starr-050307-0213-Prosopis_pallida-habitat-Kahului_airport-Maui_24444544890-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starr-050307-0213-Prosopis_pallida-habitat-Kahului_airport-Maui_(24444544890).jpg">Forest and Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -280,7 +313,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./kanaha-pond-state-wildlife-sanctuary.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/kanaha-pond/Starr-170131-0838-Cocos_nucifera-view_pond-Kanaha_Pond-Maui_(32996965200)-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/Starr-170131-0838-Cocos_nucifera-view_pond-Kanaha_Pond-Maui_32996965200-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:Starr-170131-0838-Cocos_nucifera-view_pond-Kanaha_Pond-Maui_(32996965200).jpg">Forest &amp; Kim Starr</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/deed.en">CC BY 3.0 US</a>, via Wikimedia Commons; Image Size Adjusted</p>
@@ -301,7 +334,7 @@ Historic museum showcasing Hawaiian artifacts, missionary-era furnishings, and a
               <a href="./wailuku.html">
               <img
                 class="trail-img"
-                src="../../../../../resources/images/hawaii/maui/wailuku/WailukuTownShot-400.jpg" width="400" height="300"
+                src="https://images.reduxtraveler.com/WailukuTownShot-400.jpg" width="400" height="300"
               />
             </a>
             <p class="caption"><a href="https://commons.wikimedia.org/wiki/File:WailukuTownShot.JPG">293.xx.xxx.xx</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; Image Size Adjusted</p>
